@@ -1,9 +1,6 @@
-**1.** De acuerdo al [Open Data Institute](www.theodi.org)
+**1.** De acuerdo con el [Open Data Institute](www.theodi.org) **un [Dato] es abierto cuando no tiene restricciones para su uso**.
 
-
-
-
-**2.** De acuerdo a la [Regulación en Materia de Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Regulación-en-Materia-de-Datos-Abiertos), para ser considerados como [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos), estos deberán ser:
+**2.** Para las [Instituciones Obligadas](https://github.com/escuadrondatos/BoK/wiki/Instituciones-Obligadas-a-la-Pol%C3%ADtica-de-Datos-Abiertos), de acuerdo con la [Regulación en Materia de Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Regulación-en-Materia-de-Datos-Abiertos), para ser considerados como [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos), estos deberán ser:
 
 * **Gratuitos**: Se obtendrán sin entregar a cambio contraprestación alguna.
 
