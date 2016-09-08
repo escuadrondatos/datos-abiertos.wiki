@@ -1,3 +1,3 @@
-En la Guía de Implementación de la Política de Datos Abiertos se establecen las [Instituciones obligadas] para los [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos) en sus procesos de generación, recolección, conversión, publicación, administración y actualización en Formatos Abiertos. La guía se publicó el 18 de junio del 2015 en el Diario Oficial de la Federación.
+En la Guía de Implementación de la Política de Datos Abiertos se establecen las [Instituciones Obligadas] para los [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos) en sus procesos de generación, recolección, conversión, publicación, administración y actualización en Formatos Abiertos. La guía se publicó el 18 de junio del 2015 en el Diario Oficial de la Federación.
 
 * [Guía de Implementación de la Política de Datos Abiertos (DOF)](http://www.dof.gob.mx/nota_detalle.php?codigo=5397117&fecha=18/06/2015)
