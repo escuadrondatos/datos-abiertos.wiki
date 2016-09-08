@@ -1,3 +1,3 @@
 En la Guía de Implementación de la Política de Datos Abiertos se establecen las directrices aplicables a las dependencias y entidades de la Administración Pública Federal y por las empresas productivas del Estado para los Datos Abiertos en sus procesos de generación, recolección, conversión, publicación, administración y actualización en Formatos Abiertos. La guía se publicó el 18 de junio del 2015 en el Diario Oficial de la Federación.
 
-* [Guía de Implementación de la Política de Datos Abiertos](http://www.dof.gob.mx/nota_detalle.php?codigo=5397117&fecha=18/06/2015)
+* [Guía de Implementación de la Política de Datos Abiertos (DOF)](http://www.dof.gob.mx/nota_detalle.php?codigo=5397117&fecha=18/06/2015)
