@@ -21,4 +21,4 @@
 
 * **Permanentes**: Se deberán conservar en el tiempo, para lo cual, las versiones históricas relevantes para uso público, se mantendrán disponibles a través de identificadores adecuados para tal efecto.
 
-* [Regulación en Materia de Datos Abiertos (DOF)](https://github.com/escuadrondatos/BoK/wiki/Regulación-en-Materia-de-Datos-Abiertos)
+***** [Regulación en Materia de Datos Abiertos (DOF)](https://github.com/escuadrondatos/BoK/wiki/Regulación-en-Materia-de-Datos-Abiertos)
