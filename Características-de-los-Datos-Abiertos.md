@@ -1,4 +1,5 @@
 1. De acuerdo a la [Regulación en Materia de Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Regulación-en-Materia-de-Datos-Abiertos), para ser considerados como [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos), estos deberán ser:
+2. De acuerdo al [Open Data Institute](www.theodi.org)
 
 * **Gratuitos**: Se obtendrán sin entregar a cambio contraprestación alguna.
 * **No discriminatorios**: Serán accesibles sin restricciones de acceso para los usuarios.
@@ -9,6 +10,5 @@
 * **Oportunos**: Serán actualizados periódicamente, conforme se generen.
 * **Permanentes**: Se deberán conservar en el tiempo, para lo cual, las versiones históricas relevantes para uso público, se mantendrán disponibles a través de identificadores adecuados para tal efecto.
 
-2. De acuerdo al [Open Data Institute](www.theodi.org)
 
 * [Regulación en Materia de Datos Abiertos (DOF)](https://github.com/escuadrondatos/BoK/wiki/Regulación-en-Materia-de-Datos-Abiertos)
