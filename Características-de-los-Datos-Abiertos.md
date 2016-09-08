@@ -1,4 +1,4 @@
-De acuerdo a la [Regulación en Materia de Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Regulación-en-Materia-de-Datos-Abiertos), para ser considerados como [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos), los Datos deberán ser:
+De acuerdo a la [Regulación en Materia de Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Regulación-en-Materia-de-Datos-Abiertos), para ser considerados como [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos), estos deberán ser:
 
 1. **Gratuitos**: Se obtendrán sin entregar a cambio contraprestación alguna.
 
