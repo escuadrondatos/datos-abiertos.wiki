@@ -2,5 +2,6 @@ El acuerdo tiene por objeto emitir **Políticas y Disposiciones para la Estrateg
 
 >Artículo 19 Fracción VI "Cumplir con las disposiciones aplicables en materia de datos abiertos, protección de datos personales, seguridad de la información y derechos de autor." (sic.)
 
+***
 * [Políticas y disposiciones para la Estrategia Digital Nacional (DOF)](http://www.dof.gob.mx/nota_detalle.php?codigo=5343881&fecha=08/05/2014)
 * [Modificación a las políticas y disposiciones para la Estrategia Digital Nacional (DOF)](http://www.dof.gob.mx/nota_detalle.php?codigo=5424367&fecha=04/02/2016)
