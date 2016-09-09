@@ -15,6 +15,6 @@ Normatividad asociada a la **generación** de [Datos] en las [Instituciones Obli
 * [Ley del Sistema Nacional de Información]
 * [Ley Federal de Archivos]
 
-Normatividad asociada al **manejo** de [Datos] en las [Instituciones Obligadas](https://github.com/escuadrondatos/BoK/wiki/Instituciones-Obligadas-a-la-Pol%C3%ADtica-de-Datos-Abiertos):
+Normatividad asociada al **gestión** de [Datos] en las [Instituciones Obligadas](https://github.com/escuadrondatos/BoK/wiki/Instituciones-Obligadas-a-la-Pol%C3%ADtica-de-Datos-Abiertos):
 
 * [Ley de Firma Electrónica Avanzada]
