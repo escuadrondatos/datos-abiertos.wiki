@@ -2,10 +2,10 @@ En la **Guía de Implementación de la Política de Datos Abiertos** se establec
 
 La Guía de Implementación contiene 4 pasos básicos:
 
-**1.** [Planea]: Desarrollar y publicar un [Plan de Apertura Institucional]
-**2.** [Publica]: Documentar y publicar los Datos Abiertos
-**3.** [Perfecciona]: Mejorar la calidad de los Datos Abiertos
-**4.** [Promueve]: Socializar el uso de los Datos Abiertos
+*1.* [Planea]: Desarrollar y publicar un [Plan de Apertura Institucional]
+*2.* [Publica]: Documentar y publicar los Datos Abiertos
+*3.* [Perfecciona]: Mejorar la calidad de los Datos Abiertos
+*4.* [Promueve]: Socializar el uso de los Datos Abiertos
 
 ***
 * [Guía de Implementación de la Política de Datos Abiertos (DOF)](http://www.dof.gob.mx/nota_detalle.php?codigo=5397117&fecha=18/06/2015)
