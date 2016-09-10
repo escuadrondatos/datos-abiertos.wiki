@@ -14,7 +14,7 @@ Normatividad asociada a la **generación** de **Datos** en las **Instituciones O
 * [Ley del Sistema Nacional de Información]
 * [Ley Federal de Archivos]
 
-Normatividad asociada al **intercambio** de **Datos** en las **Instituciones Obligadas**:
+Normatividad asociada al **intercambio** de **Datos** con las **Instituciones Obligadas**:
 
 * [Disposiciones Generales de la Ventanilla Única](https://github.com/escuadrondatos/BoK/wiki/Disposiciones-Generales-de-la-Ventanilla-Única)
 * [Ley de Firma Electrónica Avanzada]
