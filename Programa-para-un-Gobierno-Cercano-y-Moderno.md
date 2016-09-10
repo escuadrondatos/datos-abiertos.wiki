@@ -5,4 +5,4 @@ El **Programa para un Gobierno Cercano y Moderno 2013-2018** contempla los tipos
 >"Acción 1.3.6 Acercar a los particulares la información gubernamental mediante las nuevas tecnologías facilitando el acceso a la información." (sic.)
 
 ***
-* **PROGRAMA para un Gobierno Cercano y Moderno 2013-2018** (2013-08-30) Diario Oficial de la Federación http://www.dof.gob.mx/nota_detalle.php?codigo=5312420&fecha=30/08/2013)
+* **PROGRAMA para un Gobierno Cercano y Moderno 2013-2018** (2013-08-30) Diario Oficial de la Federación http://www.dof.gob.mx/nota_detalle.php?codigo=5312420&fecha=30/08/2013
