@@ -11,4 +11,4 @@ Esta Guía de Implementación contiene 4 pasos básicos:
 **4.** [Promueve]: Socializar el uso de Datos Abiertos
 
 ***
-* [Guía de Implementación de la Política de Datos Abiertos (DOF)](http://www.dof.gob.mx/nota_detalle.php?codigo=5397117&fecha=18/06/2015)
+* **Guía de Implementación de la Política de Datos Abiertos** (2015-06-18) Diario Oficial de la Federación http://www.dof.gob.mx/nota_detalle.php?codigo=5397117&fecha=18/06/2015
