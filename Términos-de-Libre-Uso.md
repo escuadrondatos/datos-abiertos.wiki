@@ -9,7 +9,7 @@
 * Explotar comercialmente el conjunto de datos y su contenido, y
 * Crear conjuntos de datos derivados del conjunto de datos o su contenido
 
-Siempre y cuando el uso, reuso o redistribución los [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos) claramente:
+Siempre y cuando el uso, reuso o redistribución los [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos):
 
 > * Cite la fuente de origen de donde obtuvo los Datos
 * No use la información con objeto de engañar o confundir a la población variando su sentido original y veracidad
