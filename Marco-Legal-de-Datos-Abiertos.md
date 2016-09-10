@@ -12,7 +12,7 @@ Normatividad asociada a la **publicación** de **Datos** por las **Instituciones
 
 * [Ley de Protección de Datos Personales](https://github.com/escuadrondatos/BoK/wiki/Ley-de-Protecci%C3%B3n-de-Datos-Personales)
 * [Ley Federal de Transparencia]
-* [Ley del Sistema Nacional de Información]
+* [Ley del Sistema Nacional de Información](https://github.com/escuadrondatos/BoK/wiki/Ley-del-Sistema-Nacional-de-Informaci%C3%B3n)
 * [Ley Federal de Archivos]
 
 Normatividad asociada al **intercambio** de **Datos** con las **Instituciones Obligadas**:
