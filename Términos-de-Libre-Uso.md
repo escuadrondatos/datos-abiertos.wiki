@@ -16,6 +16,6 @@ Siempre y cuando el uso, reuso o redistribución los [Datos Abiertos](https://gi
 * No aparente que su uso es una postura oficial del Gobierno o que existe un aval por la fuente de origen
 
 ***
-* **Términos de libre uso MX de los Datos Abiertos del Gobierno de México (2016-09-01) Presidencia de la República http://datos.gob.mx/libreusomx
+* **Términos de libre uso MX de los Datos Abiertos del Gobierno de México** (2016-09-01) Presidencia de la República http://datos.gob.mx/libreusomx
 
  
