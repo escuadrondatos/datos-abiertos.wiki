@@ -1,4 +1,4 @@
-**1.** De acuerdo al [Open Data Institute](www.theodi.org), los "**[Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos) deben contar con una licencia que establezca que son abiertos. Sin ella, los [Datos] no pueden ser reusados.**"
+**1.** De acuerdo al [Open Data Institute](www.theodi.org), los "**Datos Abiertos deben contar con una licencia que establezca que son abiertos. Sin ella, los [Datos] no pueden ser reusados.**"
 
 **2.** En la [Regulación en Materia de Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Regulación-en-Materia-de-Datos-Abiertos) se establece que los [Datos](https://github.com/escuadrondatos/BoK/wiki/Dato) de las [Instituciones Obligadas](https://github.com/escuadrondatos/BoK/wiki/Instituciones-Obligadas-a-la-Pol%C3%ADtica-de-Datos-Abiertos) son de **libre uso** (incluyendo para fines comerciales), mientras se **cite la fuente de origen** al ser utilizados (ver [¿Cómo Citar Datos Abiertos?](https://github.com/escuadrondatos/BoK/wiki/¿Cómo-Citar-Datos-Abiertos%3F)). Los Términos de Libre Uso del Gobierno de México establecen que cualquiera puede:
 
