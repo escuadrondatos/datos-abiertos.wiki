@@ -9,12 +9,12 @@ Normatividad relacionada a **apertura** de [Datos](https://github.com/escuadrond
 * [Términos de Libre Uso](https://github.com/escuadrondatos/BoK/wiki/Términos-de-Libre-Uso)
 
 
-Normatividad asociada a la **generación** de Datos en las Instituciones Obligadas:
+Normatividad asociada a la **generación** de **Datos** en las **Instituciones Obligadas**:
 
 * [Ley de Protección de Datos Personales]
 * [Ley del Sistema Nacional de Información]
 * [Ley Federal de Archivos]
 
-Normatividad asociada al **intercambio** de Datos en las [Instituciones Obligadas]:
+Normatividad asociada al **intercambio** de **Datos** en las **Instituciones Obligadas**:
 
 * [Ley de Firma Electrónica Avanzada]
