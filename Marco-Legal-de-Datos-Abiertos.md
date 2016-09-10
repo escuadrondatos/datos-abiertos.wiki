@@ -11,6 +11,7 @@ Normatividad relacionada con la **apertura** de [Datos](https://github.com/escua
 Normatividad asociada a la **generación** de **Datos** por las **Instituciones Obligadas**:
 
 * [Ley de Protección de Datos Personales](https://github.com/escuadrondatos/BoK/wiki/Ley-de-Protecci%C3%B3n-de-Datos-Personales)
+* [Ley Federal de Transparencia]
 * [Ley del Sistema Nacional de Información]
 * [Ley Federal de Archivos]
 
