@@ -3,4 +3,4 @@ El acuerdo por el que se aprueba la **Norma Técnica para el Acceso y Publicaci�
 >Artículo 3 "Las Unidades del Estado deberán poner a disposición de la sociedad los Conjuntos de Datos como Datos Abiertos." (sic.)
 
 ***
-* **[ACUERDO por el que se aprueba la Norma Técnica para el acceso y publicación de Datos Abiertos de la Información Estadística y Geográfica de Interés Nacional** (2014-12-04) Diario Oficial de la Federación http://www.dof.gob.mx/nota_detalle.php?codigo=5374183&fecha=04/12/2014
+* **ACUERDO por el que se aprueba la Norma Técnica para el acceso y publicación de Datos Abiertos de la Información Estadística y Geográfica de Interés Nacional** (2014-12-04) Diario Oficial de la Federación http://www.dof.gob.mx/nota_detalle.php?codigo=5374183&fecha=04/12/2014
