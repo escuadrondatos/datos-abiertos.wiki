@@ -5,4 +5,4 @@ Una de las condiciones es **citar la fuente de origen** de los [Datos](https://g
 > Por ejemplo: "Variedades Vegetales y Semillas" publicado por SAGARPA. Consultado en http://catalogo.datos.gob.mx/dataset/variedades-vegetales-y-semillas el 2014-09-04.
 
 ***
-* **Términos de Libre Uso** publicado por la Presidencia de la República en http://datos.gob.mx/libreusomx (2016-09-01)
+* **Términos de Libre Uso** (2016-09-01) Presidencia de la República http://datos.gob.mx/libreusomx 
