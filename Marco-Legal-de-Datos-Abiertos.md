@@ -8,14 +8,14 @@ Normatividad relacionada con la **apertura** de [Datos](https://github.com/escua
 * [Términos de Libre Uso](https://github.com/escuadrondatos/BoK/wiki/Términos-de-Libre-Uso)
 
 
-Normatividad asociada a la **publicación** de **Datos**:
+Normatividad relacionada con la **publicación** de **Datos**:
 
 * [Ley de Protección de Datos Personales](https://github.com/escuadrondatos/BoK/wiki/Ley-de-Protecci%C3%B3n-de-Datos-Personales)
 * [Ley Federal de Transparencia]
 * [Ley del Sistema Nacional de Información](https://github.com/escuadrondatos/BoK/wiki/Ley-del-Sistema-Nacional-de-Informaci%C3%B3n)
 * [Ley Federal de Archivos]
 
-Normatividad asociada al **intercambio** de **Datos**:
+Normatividad relacionada con el **intercambio** de **Datos**:
 
 * [Disposiciones Generales de la Ventanilla Única](https://github.com/escuadrondatos/BoK/wiki/Disposiciones-Generales-de-la-Ventanilla-Única)
 * [Ley de Firma Electrónica Avanzada]
