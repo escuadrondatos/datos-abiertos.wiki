@@ -5,4 +5,4 @@ El acuerdo tiene por objeto emitir **Políticas y Disposiciones para la Estrateg
 ***
 * **ACUERDO que tiene por objeto emitir las políticas y disposiciones para la Estrategia Digital Nacional, en materia de tecnologías de la información y comunicaciones, y en la de seguridad de la información, así como establecer el Manual Administrativo de Aplicación General en dichas materias** (2014-05-08) Diario Oficial de la Federación http://www.dof.gob.mx/nota_detalle.php?codigo=5343881&fecha=08/05/2014
 
-* [Modificación a las políticas y disposiciones para la Estrategia Digital Nacional (DOF)](http://www.dof.gob.mx/nota_detalle.php?codigo=5424367&fecha=04/02/2016)
+* **ACUERDO por el que se modifican las políticas y disposiciones para la Estrategia Digital Nacional, en materia de tecnologías de la información y comunicaciones, y en la de seguridad de la información, así como el Manual Administrativo de Aplicación General en dichas materias** (2016-02-04) Diario Oficial de la Federación http://www.dof.gob.mx/nota_detalle.php?codigo=5424367&fecha=04/02/2016
