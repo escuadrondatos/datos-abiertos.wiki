@@ -1,4 +1,4 @@
-En el contexto legal mexicano, se cuenta con la siguiente normatividad referente a los [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos):
+En el contexto legal Mexicano, se refiere a la siguiente normatividad relativa a [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos):
 
 **1.** Relacionada con la **apertura** de [Datos](https://github.com/escuadrondatos/BoK/wiki/Dato):
 
