@@ -8,7 +8,7 @@ Normatividad relacionada con la **apertura** de [Datos](https://github.com/escua
 * [Términos de Libre Uso](https://github.com/escuadrondatos/BoK/wiki/Términos-de-Libre-Uso)
 
 
-Normatividad asociada a la **generación** de **Datos** por las **Instituciones Obligadas**:
+Normatividad asociada a la **publicación** de **Datos** por las **Instituciones Obligadas**:
 
 * [Ley de Protección de Datos Personales](https://github.com/escuadrondatos/BoK/wiki/Ley-de-Protecci%C3%B3n-de-Datos-Personales)
 * [Ley Federal de Transparencia]
