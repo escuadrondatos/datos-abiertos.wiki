@@ -3,4 +3,4 @@ El decreto por el que se establece la **Regulación en Materia de Datos Abiertos
 >Artículo Tercero "Las dependencias y entidades, así como las empresas productivas del Estado, deberán observar las disposiciones que, en su caso, emita la Unidad, en las que se establecerán las directrices para los datos abiertos en sus procesos de generación, recolección, conversión, publicación, administración y actualización en formatos abiertos." (sic.)
 
 ***
-* **Regulación en Materia de Datos Abiertos** (2016-09-01) Diario Oficial de la Federación http://www.dof.gob.mx/nota_detalle.php?codigo=5382838&fecha=20/02/2015
+* **DECRETO por el que se establece la regulación en materia de Datos Abiertos.** (2016-09-01) Diario Oficial de la Federación http://www.dof.gob.mx/nota_detalle.php?codigo=5382838&fecha=20/02/2015
