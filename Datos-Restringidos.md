@@ -1,0 +1,6 @@
+Datos Restringidos son aquellos que forman parte de [Información] clasificada excepcionalmente como reservada por razones de interés público y seguridad nacional, en los términos dispuestos por la [Ley General de Transparencia](https://github.com/escuadrondatos/BoK/wiki/Ley-General-de-Transparencia).
+
+>Artículo 4 "El derecho humano de acceso a la información comprende solicitar, investigar, difundir, buscar y recibir información. Toda la información generada, obtenida, adquirida, transformada o en posesión de los sujetos obligados es pública y accesible a cualquier persona en los términos y condiciones que se establezcan en la presente Ley, en los tratados internacionales de los que el Estado mexicano sea parte, la Ley Federal, las leyes de las Entidades Federativas y la normatividad aplicable en sus respectivas competencias; sólo podrá ser clasificada excepcionalmente como reservada temporalmente por razones de interés público y seguridad nacional, en los términos dispuestos por esta Ley."
+
+***
+* **DECRETO por el que se expide la Ley General de Transparencia y Acceso a la Información Pública** (2015-05-04) Diario Oficial de la Federación http://www.dof.gob.mx/nota_detalle.php?codigo=5391143&fecha=04/05/2015
