@@ -2,5 +2,7 @@ La **Ley General de Transparencia y Acceso a la Información Pública** tiene po
 
 >Artículo 3 "Toda la información pública generada, obtenida, adquirida, transformada o en posesión de los sujetos obligados es pública y será accesible a cualquier persona, para lo que se deberán habilitar todos los medios, acciones y esfuerzos disponibles en los términos y condiciones que establezca esta Ley, la Ley Federal y las correspondientes de las Entidades Federativas, así como demás normas aplicables." (sic.)
 
+>Artículo 51 "Los Organismos garantes promoverán la publicación de la información de Datos Abiertos y Accesibles." (sic.)
+
 ***
 * **DECRETO por el que se expide la Ley General de Transparencia y Acceso a la Información Pública** (2015-05-04) Diario Oficial de la Federación http://www.dof.gob.mx/nota_detalle.php?codigo=5391143&fecha=04/05/2015
