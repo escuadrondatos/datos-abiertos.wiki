@@ -1,22 +1,28 @@
-**1.** De acuerdo con el [Open Data Institute](http://www.theodi.org), "**un [Dato] es abierto cuando no tiene restricciones para su uso**."
+**1.** De acuerdo con el [Open Knowledge International](https://okfn.org), las propiedades clave de los [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos) son:
+
+* **Disponibilidad y acceso**: Los [Datos](https://github.com/escuadrondatos/BoK/wiki/Dato) deben estar enteramente  **disponibles** preferentemente en internet a un costo no mayor a lo razonablemente requerido para su reproducción. Los datos también deben ser **accesibles** en un formato conveniente y modificable (ver [Estándares de Apertura]).
+
+* **Reuso y redistribución**: Los Datos deben proveerse bajo [Términos de Libre Uso](https://github.com/escuadrondatos/BoK/wiki/Términos-de-Libre-Uso) que permitan el reuso y redistribución, incluyendo el cruce con otros Datos. Los datos deben ser **legibles por máquina**.
+
+* **Participación universal**: **Todos deben ser capaces de usar, reusar y redistribuir los Datos** (no debe existir discriminación hacia tecnologías, áreas de emprendimiento, personas o grupos). Por ejemplo, no se permite una restricción de 'no comercialización' que evite un uso 'comercial', ni tampoco restricciones de uso para ciertos fines (e.g. solo educación).
 
 **2.** Para las [Instituciones Obligadas](https://github.com/escuadrondatos/BoK/wiki/Instituciones-Obligadas-a-la-Pol%C3%ADtica-de-Datos-Abiertos), y conforme a la [Regulación en Materia de Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Regulación-en-Materia-de-Datos-Abiertos), para ser considerados como [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos), estos deberán ser:
 
-* _Gratuitos_: Se obtendrán sin entregar a cambio contraprestación alguna.
+* **Gratuitos**: Se obtendrán sin entregar a cambio contraprestación alguna.
 
-* _No discriminatorios_: Serán accesibles sin restricciones de acceso para los usuarios.
+* **No discriminatorios**: Serán accesibles sin restricciones de acceso para los usuarios.
 
-* _De libre uso_: Citarán la fuente de origen como único requerimiento para ser utilizados libremente.
+* **De libre uso**: Citarán la fuente de origen como único requerimiento para ser utilizados libremente.
 
-* _Legibles por máquinas_: Deberán estar estructurados, total o parcialmente, para ser procesados e interpretados por equipos electrónicos de manera automática.
+* **Legibles por máquinas**: Deberán estar estructurados, total o parcialmente, para ser procesados e interpretados por equipos electrónicos de manera automática.
 
-* _Integrales_: Deberán contener, en la medida de lo posible, el tema que describen a detalle y con los metadatos necesarios.
+* **Integrales**: Deberán contener, en la medida de lo posible, el tema que describen a detalle y con los metadatos necesarios.
 
-* _Primarios_: Provendrán de la fuente de origen con el máximo nivel de desagregación posible.
+* **Primarios**: Provendrán de la fuente de origen con el máximo nivel de desagregación posible.
 
-* _Oportunos_: Serán actualizados periódicamente, conforme se generen.
+* **Oportunos**: Serán actualizados periódicamente, conforme se generen.
 
-* _Permanentes_: Se deberán conservar en el tiempo, para lo cual, las versiones históricas relevantes para uso público, se mantendrán disponibles a través de identificadores adecuados para tal efecto.
+* **Permanentes**: Se deberán conservar en el tiempo, para lo cual, las versiones históricas relevantes para uso público, se mantendrán disponibles a través de identificadores adecuados para tal efecto.
 
 ***
-* [Regulación en Materia de Datos Abiertos (DOF)](https://github.com/escuadrondatos/BoK/wiki/Regulación-en-Materia-de-Datos-Abiertos)
+* DECRETO por el que se establece la regulación en materia de Datos Abiertos (2015-02-20) Diario Oficial de la Federación http://www.dof.gob.mx/nota_detalle.php?codigo=5382838&fecha=20/02/2015
