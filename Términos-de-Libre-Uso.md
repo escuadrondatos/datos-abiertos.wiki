@@ -13,7 +13,7 @@ Siempre y cuando el uso, reuso o redistribución de los [Datos Abiertos](https:/
 
 > * Cite la fuente de origen de donde obtuvo los Datos
 * No use la información con objeto de engañar o confundir a la población variando su sentido original y veracidad
-* No aparente que su uso es una postura oficial del Gobierno o que existe un aval por la fuente de origen
+* No aparente que su uso es una postura oficial del Gobierno o que sirve de aval por ser la fuente de origen
 
 ***
 * **Términos de libre uso MX de los Datos Abiertos del Gobierno de México** (2016-09-01) Presidencia de la República http://datos.gob.mx/libreusomx
