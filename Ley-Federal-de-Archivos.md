@@ -1,0 +1,6 @@
+La **Ley Federal de Archivos** tiene por objeto establecer las disposiciones que permitan la organización y conservación de los archivos en posesión de los Poderes de la Unión, los organismos constitucionales autónomos y los organismos con autonomía legal, así como establecer los mecanismos de coordinación y de concertación entre la Federación, las entidades federativas, el Distrito Federal y los municipios para la conservación del patrimonio documental de la Nación, así como para fomentar el resguardo, difusión y acceso de archivos privados de relevancia histórica, social, técnica, científica o cultural. Fue suscrita por la Presidencia de la República el 23 de Enero de 2012 en el DOF.
+
+>Artículo 6 Fracción III "Regular la organización y conservación del sistema institucional de archivos de los sujetos obligados, a fin de que éstos se preserven actualizados y permitan la publicación en medios electrónicos de la información relativa a sus indicadores de gestión y el ejercicio de recursos públicos, así como de aquélla que por su contenido tenga un alto valor para la sociedad." (sic.)
+
+***
+* **DECRETO por el que se expide la Ley Federal de Archivos** (2012-02-23) Diario Oficial de la Federación http://dof.gob.mx/nota_detalle.php?codigo=5230610&fecha=23/01/2012
