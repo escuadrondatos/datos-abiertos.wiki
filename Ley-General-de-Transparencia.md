@@ -1,0 +1,6 @@
+La **Ley General de Transparencia y Acceso a la Información Pública** tiene por objeto establecer los principios, bases generales y procedimientos para garantizar el derecho de acceso a la [Información] en posesión de cualquier autoridad, entidad, órgano y organismo de los poderes Legislativo, Ejecutivo y Judicial, órganos autónomos, partidos políticos, fideicomisos y fondos públicos, así como de cualquier persona física, moral o sindicato que reciba y ejerza recursos públicos o realice actos de autoridad de la Federación, las Entidades Federativas y los municipios. Fue suscrita por la Presidencia de la República el 4 de mayo de 2015 en el DOF.
+
+>Artículo 3 "Toda la información pública generada, obtenida, adquirida, transformada o en posesión de los sujetos obligados es pública y será accesible a cualquier persona, para lo que se deberán habilitar todos los medios, acciones y esfuerzos disponibles en los términos y condiciones que establezca esta Ley, la Ley Federal y las correspondientes de las Entidades Federativas, así como demás normas aplicables." (sic.)
+
+***
+* **DECRETO por el que se expide la Ley General de Transparencia y Acceso a la Información Pública** (2015-05-04) Diario Oficial de la Federación http://www.dof.gob.mx/nota_detalle.php?codigo=5391143&fecha=04/05/2015
