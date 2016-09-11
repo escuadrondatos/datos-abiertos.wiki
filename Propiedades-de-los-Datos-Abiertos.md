@@ -1,6 +1,6 @@
 **1.** De acuerdo con el [Open Knowledge International](https://okfn.org), las propiedades clave de los [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos) son:
 
-* **Disponibilidad y acceso**: Los [Datos](https://github.com/escuadrondatos/BoK/wiki/Dato) deben estar enteramente  **disponibles** preferentemente en internet a un costo no mayor a lo razonablemente requerido para su reproducción. Los datos también deben ser **accesibles** en un formato conveniente y modificable (ver [Estándares de Apertura]).
+* **Disponibilidad y acceso**: Los [Datos](https://github.com/escuadrondatos/BoK/wiki/Dato) deben estar enteramente  **disponibles** preferentemente en internet a un costo no mayor a lo razonablemente requerido para su reproducción. Los datos también deben ser **accesibles** en un formato conveniente y modificable (ver [Estándares para Datos Abiertos]).
 
 * **Reuso y redistribución**: Los Datos deben proveerse bajo [Términos de Libre Uso](https://github.com/escuadrondatos/BoK/wiki/Términos-de-Libre-Uso) que permitan el reuso y redistribución, incluyendo el cruce con otros Datos. Los datos deben ser **legibles por máquina**.
 
