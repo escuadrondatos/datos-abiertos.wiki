@@ -3,4 +3,6 @@
 **2.** Conforme a la [Regulación en Materia de Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Regulación-en-Materia-de-Datos-Abiertos) un **Dato** es "el registro informativo simbólico, cuantitativo o cualitativo, generado u obtenido por las dependencias y entidades de la Administración Pública Federal, así como por las empresas productivas del Estado."
 
 ***
+* **What is open data?** (2016-09-01) Open Data Institute https://theodi.org/what-is-open-data
+
 * **DECRETO por el que se establece la regulación en materia de Datos Abiertos** (2015-02-20) Diario Oficial de la Federación http://www.dof.gob.mx/nota_detalle.php?codigo=5382838&fecha=20/02/2015
