@@ -14,7 +14,7 @@ En México, el marco legal se hace referencia a la siguiente normatividad en mat
 * [Ley de Protección de Datos Personales](https://github.com/escuadrondatos/BoK/wiki/Ley-de-Protecci%C3%B3n-de-Datos-Personales)
 * [Ley General de Transparencia](https://github.com/escuadrondatos/BoK/wiki/Ley-General-de-Transparencia)
 * [Ley del Sistema Nacional de Información](https://github.com/escuadrondatos/BoK/wiki/Ley-del-Sistema-Nacional-de-Informaci%C3%B3n)
-* [Ley Federal de Archivos]
+* [Ley Federal de Archivos](https://github.com/escuadrondatos/BoK/wiki/Ley-Federal-de-Archivos)
 
 **3.** Relacionada con el **intercambio** de **Datos**:
 
