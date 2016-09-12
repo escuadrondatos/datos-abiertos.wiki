@@ -1,0 +1,4 @@
+Las [Políticas y Disposiciones para la Estrategia Digital Nacional](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Pol%C3%ADticas-y-Disposiciones-para-la-Estrategia-Digital-Nacional) se refieren a **Aplicativo de Cómputo** al "software y/o los sistemas informáticos, que se conforman por un conjunto de componentes o programas construidos con herramientas que habilitan una funcionalidad o digitalizan un proceso, de acuerdo a requerimientos previamente definidos." (sic.)
+
+***
+* **ACUERDO por el que se modifican las políticas y disposiciones para la Estrategia Digital Nacional, en materia de tecnologías de la información y comunicaciones, y en la de seguridad de la información, así como el Manual Administrativo de Aplicación General en dichas materias** (2016-02-04) Diario Oficial de la Federación http://www.dof.gob.mx/nota_detalle.php?codigo=5424367&fecha=04/02/2016
