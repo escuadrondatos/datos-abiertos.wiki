@@ -1,0 +1,4 @@
+Conforme a la [Guía de Implementación](https://github.com/escuadrondatos/BoK/wiki/Gu%C3%ADa-de-Implementación-de-la-Pol%C3%ADtica-de-Datos-Abiertos), el **Secretario Técnico** designado por el [Grupo de Trabajo] deberá tener un cargo mínimo de Director General Adjunto, homólogo o equivalente, y será responsable de mantener y dar seguimiento a los acuerdos tomados en el Grupo, su seguimiento y coordinar las comunicaciones con el [Subgrupo de Fomento al Uso].
+
+***
+* **Guía de Implementación de la Política de Datos Abiertos** (2015-06-18) Diario Oficial de la Federación http://www.dof.gob.mx/nota_detalle.php?codigo=5397117&fecha=18/06/2015
