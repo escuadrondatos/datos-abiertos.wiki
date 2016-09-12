@@ -23,5 +23,4 @@
 * [Oficio de Designación]
 * [Plan de Apertura Institucional]
 * [Recurso de Datos]
-* [Responsable de Datos]
 * [Secretario Técnico](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Secretario-T%C3%A9cnico)
