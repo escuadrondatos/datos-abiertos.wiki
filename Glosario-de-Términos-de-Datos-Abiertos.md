@@ -7,7 +7,7 @@
 * [Conjunto de Datos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Conjunto-de-Datos)
 * [Dato](https://github.com/escuadrondatos/BoK/wiki/Dato)
 * [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos)
-* [Datos Privados](https://github.com/escuadrondatos/BoK/wiki/Datos-Personales)
+* [Datos Privados](https://github.com/escuadrondatos/BoK/wiki/Datos-Privados)
 * [Datos Restringidos](https://github.com/escuadrondatos/BoK/wiki/Datos-Restringidos)
 * [Estrategia Digital Nacional]
 * [Enlace de Comunicación Digital]
