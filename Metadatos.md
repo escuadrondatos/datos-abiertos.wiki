@@ -1,0 +1,4 @@
+La [Regulación en Materia de Datos Abiertos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Regulaci%C3%B3n-en-Materia-de-Datos-Abiertos) se refiere a los **Metadatos** como "los datos estructurados y actualizados que describen el contexto y las características de contenido, captura, procesamiento, calidad, condición, acceso y distribución de un conjunto de datos, que sirven para facilitar su búsqueda, identificación y uso." (sic.)
+
+***
+* **DECRETO por el que se establece la regulación en materia de Datos Abiertos** (2015-02-20) Diario Oficial de la Federación http://www.dof.gob.mx/nota_detalle.php?codigo=5382838&fecha=20/02/2015
