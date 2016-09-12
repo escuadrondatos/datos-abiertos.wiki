@@ -1,4 +1,4 @@
-De acuerdo con la [Ley de Protección de Datos Personales](https://github.com/escuadrondatos/BoK/wiki/Ley-de-Protecci%C3%B3n-de-Datos-Personales), los **Datos Personales** son **cualquier información concerniente a una persona física identificada o identificable**, recabada lícitamente conforme a disposiciones previstas.
+La definición de **Datos Privados** se apega a la conotación en la [Ley de Protección de Datos Personales](https://github.com/escuadrondatos/BoK/wiki/Ley-de-Protecci%C3%B3n-de-Datos-Personales) de los **Datos Personales**, como **cualquier información concerniente a una persona física identificada o identificable**, recabada lícitamente conforme a disposiciones previstas.
 
 ***
 * **DECRETO por el que se expide la Ley Federal de Protección de Datos Personales en Posesión de los Particulares y se reforman los artículos 3, fracciones II y VII, y 33, así como la denominación del Capítulo II, del Título Segundo, de la Ley Federal de Transparencia y Acceso a la Información Pública Gubernamental** (2010-07-05) Diario Oficial de la Federación http://dof.gob.mx/nota_detalle.php?codigo=5150631&fecha=05/07/2010
