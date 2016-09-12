@@ -13,7 +13,7 @@
 * [Enlace de Comunicación Digital]
 * [Enlace Institucional](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Enlace-Institucional)
 * [Formato Abierto]
-* [Grupo de Trabajo]
+* [Grupo de Trabajo](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Grupo-de-Trabajo)
 * [Información]
 * [Información de Interés Nacional]
 * [Información Pública]
