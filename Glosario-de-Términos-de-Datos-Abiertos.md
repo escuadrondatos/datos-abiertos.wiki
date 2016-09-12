@@ -11,7 +11,7 @@
 * [Datos Restringidos](https://github.com/escuadrondatos/BoK/wiki/Datos-Restringidos)
 * [Estrategia Digital Nacional]
 * [Enlace de Comunicación Digital]
-* [Enlace Institucional]
+* [Enlace Institucional](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Enlace-Institucional)
 * [Formato Abierto]
 * [Grupo de Trabajo]
 * [Información]
@@ -25,3 +25,4 @@
 * [Plan de Apertura Institucional]
 * [Recurso de Datos]
 * [Responsable de Datos]
+* [Secretario Técnico](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Secretario-T%C3%A9cnico)
