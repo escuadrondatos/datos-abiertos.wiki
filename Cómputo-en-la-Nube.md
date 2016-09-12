@@ -1,0 +1,4 @@
+Las [Políticas y Disposiciones para la Estrategia Digital Nacional](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Pol%C3%ADticas-y-Disposiciones-para-la-Estrategia-Digital-Nacional) se refieren a **Cómputo en la Nube** al "modelo de prestación de servicios digitales que permite a las Instituciones acceder a un catálogo de servicios digitales estandarizados, los cuales pueden ser: de infraestructura como servicios, de plataforma como servicios y de software como servicios." (sic.)
+
+***
+* **ACUERDO que tiene por objeto emitir las políticas y disposiciones para la Estrategia Digital Nacional, en materia de tecnologías de la información y comunicaciones, y en la de seguridad de la información, así como establecer el Manual Administrativo de Aplicación General en dichas materias** (2014-05-08) Diario Oficial de la Federación http://www.dof.gob.mx/nota_detalle.php?codigo=5343881&fecha=08/05/2014
