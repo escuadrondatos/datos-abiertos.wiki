@@ -20,7 +20,7 @@
 * [ISO-8601]: Formatos de Fecha y Hora
 * [SI]: Sistema Internacional de Unidades
 
-**5.** Sobre **Información**:
+**5.** Sobre **Información Pública**:
 * [CAP-2]: Protocolo de Alerta Común
 * [OCDS]: Estándar de Datos de Contrataciones Abiertas
 * [GTFS]: Especificación General de Fuentes de Transporte
