@@ -22,4 +22,5 @@ ODT|Texto|Formato con notación XML, del estándar abierto OpenDocument
 DOCX|Texto|El formato de archivo DOCX está conformado por una estructura XML con una especificación abierta, lo cual permite que sea ampliamente soportado por gran variedad de procesadores de palabras.
 PDF|Texto|Este formato contiene los datos de manera desestructurada.
 
+***
 * **Guía de Implementación de la Política de Datos Abiertos** (2015-06-18) Diario Oficial de la Federación http://www.dof.gob.mx/nota_detalle.php?codigo=5397117&fecha=18/06/2015
