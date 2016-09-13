@@ -13,7 +13,7 @@
 
 **3.** Sobre **Legibilidad por Máquina**:
 * [ASCII]: Código Estándar Americano para Intercambiar Información
-* [IANA]: Tipos de Medios
+* [IANA: Tipos de Medios](https://github.com/escuadrondatos/BoK-Datos-Abiertos/wiki/Tipos-de-Medios)
 * [UTF-8]: Formato de Transformación Unicode
 
 **4.** Sobre **Interoperabilidad** de Datos:
