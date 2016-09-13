@@ -24,4 +24,4 @@ ds:quality|Información adicional sobre la calidad y procesos de control de cali
 
 * **Guía de Implementación de la Política de Datos Abiertos** (2015-06-18) Diario Oficial de la Federación http://www.dof.gob.mx/nota_detalle.php?codigo=5397117&fecha=18/06/2015
 
-* **Data Catalog Vocabulary DCAT** (2014-01-16) World Wide Web Consortium http://www.w3.org/TR/vocab-dcat
+* **Data Catalog Vocabulary DCAT** (en línea) World Wide Web Consortium http://www.w3.org/TR/vocab-dcat
