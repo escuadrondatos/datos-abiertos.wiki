@@ -13,7 +13,7 @@
 
 **3.** Sobre **Legibilidad por Máquina**:
 * [ASCII]: Código Estándar Americano para Intercambiar Información
-* [RFC-6838: Tipos de Medios](https://github.com/escuadrondatos/BoK-Datos-Abiertos/wiki/Tipos-de-Medios)
+* [RFC-6838: Tipos de Medios](https://github.com/escuadrondatos/BoK-Datos-Abiertos/wiki/RFC-6838)
 * [UTF-8]: Formato de Transformación Unicode
 
 **4.** Sobre **Interoperabilidad** de Datos:
