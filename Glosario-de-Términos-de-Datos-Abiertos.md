@@ -7,7 +7,7 @@
 * [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos)
 * [Datos Privados](https://github.com/escuadrondatos/BoK/wiki/Datos-Privados)
 * [Datos Restringidos](https://github.com/escuadrondatos/BoK/wiki/Datos-Restringidos)
-* [Estrategia Digital Nacional]
+* [Estrategia Digital Nacional](https://github.com/escuadrondatos/BoK-Datos-Abiertos/wiki/Estrategia-Digital-Nacional)
 * [Enlace Institucional](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Enlace-Institucional)
 * [Formato Abierto](https://github.com/escuadrondatos/BoK-Datos-Abiertos/wiki/Formato-Abierto)
 * [Grupo de Trabajo](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Grupo-de-Trabajo)
