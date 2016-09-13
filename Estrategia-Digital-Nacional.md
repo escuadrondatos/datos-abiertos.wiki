@@ -6,7 +6,7 @@ Conforme al [Programa para un Gobierno Cercano y Moderno](https://github.com/esc
 
 > * Impulsar mediante el uso de las TIC, el desarrollo de la modernización del gobierno y la mejora de los servicios y bienes públicos. Lo anterior supone contar con habilitadores digitales como la conectividad, asequibilidad, inclusión y alfabetización digital, la interoperabilidad y el uso de [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos), así como el marco jurídico adecuado para tales efectos.
 
-La elaboración y aplicación de esta estrategia fue encomendada a la [Coordinación de Estrategia Digital Nacional](http://www.gob.mx/mexicodigital/) de la Presidencia de la República.
+La elaboración y aplicación de esta estrategia fue encomendada a la [Coordinación de Estrategia Digital Nacional](http://www.gob.mx/mexicodigital/) de la **Presidencia de la República**.
 
 ***
 * **PROGRAMA para un Gobierno Cercano y Moderno 2013-2018** (2013-08-30) Diario Oficial de la Federación http://www.dof.gob.mx/nota_detalle.php?codigo=5312420&fecha=30/08/2013
