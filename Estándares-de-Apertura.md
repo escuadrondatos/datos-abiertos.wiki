@@ -21,7 +21,7 @@ Sobre **Interoperabilidad**:
 * [ISO-8601]: Formatos de Fecha y Hora
 * [SI]: Sistema Internacional de Unidades
 
-Sobre **Temas**:
+Sobre **Información**:
 * [CAP]: Protocolo de Alerta Común
 * [OCDS]: Estándar de Datos de Contrataciones Abiertas
 
