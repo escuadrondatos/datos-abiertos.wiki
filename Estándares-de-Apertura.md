@@ -1,9 +1,9 @@
 
 
-Sobre [Metadatos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Metadatos):
+**1.** Sobre [Metadatos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Metadatos):
 * [DCAT](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/DCAT): Vocabulario de Catálogo de Datos DCAT
 
-Sobre **Datos Geográficos**:
+**2.** Sobre **Datos Geográficos**:
 * [CCP]: Catálogo de Códigos Postales
 * [CMGN]: Catálogo del Marco Geoestadístico Nacional
 * [GML]: Lenguaje de Marcado Geográfico
@@ -12,16 +12,16 @@ Sobre **Datos Geográficos**:
 * [UN-M49]: Código Universal de Países
 * [WGS-84]: Sistema Geodésico Mundial 84
 
-Sobre **Legibilidad por Máquina**:
+**3.** Sobre **Legibilidad por Máquina**:
 * [ASCII]: Código Estándar Americano para Intercambiar Información
 * [IANA]: Tipos de Medios
 * [UTF-8]: Formato de Transformación Unicode
 
-Sobre **Interoperabilidad**:
+**4.** Sobre **Interoperabilidad**:
 * [ISO-8601]: Formatos de Fecha y Hora
 * [SI]: Sistema Internacional de Unidades
 
-Sobre **Información**:
+**5.** Sobre **Información**:
 * [CAP]: Protocolo de Alerta Común
 * [OCDS]: Estándar de Datos de Contrataciones Abiertas
 
