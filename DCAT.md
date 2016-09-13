@@ -4,7 +4,7 @@ El **DCAT** (Data Catalog Vocabulary) es un marco de referencia de [Metadatos](h
 
 >**Conjunto de Datos** (dcat:Dataset) conformado por una colección de [Datos](https://github.com/escuadrondatos/BoK/wiki/Dato) publicados y curados por un solo responsable, disponibles para su acceso o descarga en uno o más formatos (Recursos de Datos).
 
->**Recurso de Datos** (dcat:Distribution) como una forma disponible de un **Conjunto de Datos** (Dataset). Cada **Conjunto de Datos** puede estar disponible en diferentes formas, como diferente temporalidad, representación (tabular, geográfica, textual) o [Formato]  (e.g. un [CSV] descargable, un [API] o una fuente [RSS]).  
+>**Recurso de Datos** (dcat:Distribution) como una forma disponible de un **Conjunto de Datos** (dcat:Dataset). Cada **Conjunto de Datos** puede estar disponible en diferentes formas, como diferente temporalidad, representación (tabular, geográfica, textual) o [Formato]  (e.g. un [CSV] descargable, un [API] o una fuente [RSS]).  
 
 ***
 * **Data Catalog Vocabulary DCAT** (2014-01-16) World Wide Web Consortium http://www.w3.org/TR/vocab-dcat
