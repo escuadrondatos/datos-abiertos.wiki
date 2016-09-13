@@ -16,7 +16,6 @@
 * [Información Pública]
 * [Infraestructura Estratégica de Datos Abiertos]
 * [Instituciones Obligadas](https://github.com/escuadrondatos/BoK/wiki/Instituciones-Obligadas-a-la-Pol%C3%ADtica-de-Datos-Abiertos)
-* [Inventario Institucional de Datos]
 * [Metadatos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Metadatos)
 * [Oficio de Designación](https://github.com/escuadrondatos/BoK-Datos-Abiertos/wiki/Oficio-de-Designaci%C3%B3n)
 * [Plan de Apertura Institucional]
