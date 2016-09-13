@@ -1,6 +1,6 @@
 El **DCAT** (Data Catalog Vocabulary) es un marco de referencia de [Metadatos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Metadatos) para facilitar la interoperabilidad entre [Catálogos de Datos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Cat%C3%A1logo-de-Datos) publicados en Internet. Este es mantenido por el [World Wide Web Consortium](http://www.w3.org) y se compone principalmente de:
 
->**Catálogo de Datos** (dcat:Catalog) conformado por una colección curada de **Metadatos** sobre [Conjuntos de Datos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Conjunto-de-Datos) (Datasets).
+>**Catálogo de Datos** (dcat:Catalog) conformado por una colección curada de **Metadatos** sobre [Conjuntos de Datos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Conjunto-de-Datos) (dcat:Dataset).
 
 >**Conjunto de Datos** (dcat:Dataset) conformado por una colección de [Datos](https://github.com/escuadrondatos/BoK/wiki/Dato) publicados y curados por un solo responsable, disponibles para su acceso o descarga en uno o más formatos (Recursos de Datos).
 
