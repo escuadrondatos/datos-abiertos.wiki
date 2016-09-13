@@ -7,7 +7,6 @@
 * [CCP]: Catálogo de Códigos Postales
 * [CMGN]: Catálogo del Marco Geoestadístico Nacional
 * [GML]: Lenguaje de Marcado Geográfico
-* [GTFS]: Especificación General de Fuentes de Transporte
 * [NTDG]: Norma Técnica de Domicilios Geográficos
 * [UN-M49]: Código Universal de Países
 * [WGS-84]: Sistema Geodésico Mundial 84
@@ -24,4 +23,5 @@
 **5.** Sobre **Información**:
 * [CAP-2]: Protocolo de Alerta Común
 * [OCDS]: Estándar de Datos de Contrataciones Abiertas
+* [GTFS]: Especificación General de Fuentes de Transporte
 
