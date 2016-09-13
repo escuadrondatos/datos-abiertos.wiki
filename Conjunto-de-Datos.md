@@ -1,6 +1,8 @@
 **1.** Conforme al estándar [DCAT](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/DCAT) el **Conjunto de Datos** (dcat:Dataset) es **una colección de [Datos](https://github.com/escuadrondatos/BoK/wiki/Dato) publicados y curados por un solo responsable, disponibles para su acceso o descarga en uno o más formatos** (dcat:Distribution).
 
-**2.** La [Regulación en Materia de Datos Abiertos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Regulaci%C3%B3n-en-Materia-de-Datos-Abiertos) se refiere al **Conjunto de Datos** como "la serie de datos estructurados, vinculados entre sí y agrupados dentro de una misma unidad temática y física, de forma que puedan ser procesados apropiadamente para obtener información." (sic.) La [Guía de Implementación](https://github.com/escuadrondatos/BoK/wiki/Gu%C3%ADa-de-Implementación-de-la-Pol%C3%ADtica-de-Datos-Abiertos) de la Política de Datos Abiertos, establece que los [Metadatos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Metadatos) de un **Conjunto de Datos** son:
+**2.** La [Regulación en Materia de Datos Abiertos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Regulaci%C3%B3n-en-Materia-de-Datos-Abiertos) se refiere al **Conjunto de Datos** como "la serie de datos estructurados, vinculados entre sí y agrupados dentro de una misma unidad temática y física, de forma que puedan ser procesados apropiadamente para obtener información." (sic.) 
+
+**3.** La [Guía de Implementación](https://github.com/escuadrondatos/BoK/wiki/Gu%C3%ADa-de-Implementación-de-la-Pol%C3%ADtica-de-Datos-Abiertos) de la Política de Datos Abiertos, establece que los [Metadatos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Metadatos) de un **Conjunto de Datos** son:
 
 Descriptor|Definición
 ---|---
