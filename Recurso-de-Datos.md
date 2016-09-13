@@ -10,8 +10,8 @@ rs:description|(ver ds:description) esta explicación es adicional a la que exis
 rs:downloadURL*|Dirección electrónica (enlace) para la descarga del recurso.
 rs:mediaType*|Formato de archivo del recurso a descargar (e.g. "text/csv", "application/rss+xml") conforme a la especificación [IANA]. Este campo permite al usuario buscar conjuntos de datos por formato en [datos.gob.mx](http://www.datos.gob.mx).
 rs:byteSize|El tamaño en bytes del recurso o descargable (e.g. 3145728 B).
-rs:temporal|(ver ds:temporal).
-rs:spatial|(ver ds:spatial).
+rs:temporal|La fecha o fechas que cubren los Datos en formato **ISO-8601** (e.g. "2013", "2010/2012", "2014-01/2014-04"). Si es un rango de fechas, deberán ordenarse ascendentemente.
+rs:spatial|El espacio geográfico que cubre el conjunto de datos. Puede ser una región, el nombre de un lugar, una clave del [CMGN] de INEGI, un polígono o un cuadro delimitador de coordenadas geográficas (bounding-box) en [GML] (e.g. "Baja California", "002", http://www.geonames.org/4017700/baja-california.html, "estatal", o "32.71,-112.32 27.99, -118.45").
 rs:codelists|Información y documentación sobre los códigos utilizados en el recurso de datos (e.g. Marco Geoestadístico Nacional o [ISO-8601]).
 rs:codelistlink|Hipervínculos a las fuentes oficiales de los códigos y estándares utilizados.
 rs:copyright|En caso de ser necesario, describir los derechos de copyright de los datos o información contenida dentro del recurso de datos (e.g. fotografías de un acervo).
