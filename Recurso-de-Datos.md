@@ -1,6 +1,8 @@
 **1.** Conforme al estándar [DCAT](https://github.com/escuadrondatos/BoK-Datos-Abiertos/wiki/DCAT) un **Recurso de Datos** (dcat:Distribution) es una forma disponible de un [Conjunto de Datos](https://github.com/escuadrondatos/BoK-Datos-Abiertos/wiki/Conjunto-de-Datos) (dcat:Dataset). Cada **Conjunto de Datos** puede estar disponible en diferentes formas, tales como temporalidad, representación (tabular, geográfica, textual) o [Formato]  (e.g. un [CSV] descargable, un [API] o una fuente [RSS]).
 
-**2.** La [Guía de Implementación](https://github.com/escuadrondatos/BoK/wiki/Gu%C3%ADa-de-Implementación-de-la-Pol%C3%ADtica-de-Datos-Abiertos) de la Política de Datos Abiertos, se refiere a los **Recursos de Datos** como "los archivos descargables en formatos abiertos y accesibles mediante diversos medios de distribución." (sic.)  Conforme a esta Guía, los [Metadatos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Metadatos) de un **Recurso de Datos** son:
+**2.** La [Guía de Implementación](https://github.com/escuadrondatos/BoK/wiki/Gu%C3%ADa-de-Implementación-de-la-Pol%C3%ADtica-de-Datos-Abiertos) de la Política de Datos Abiertos, se refiere a los **Recursos de Datos** como "los archivos descargables en formatos abiertos y accesibles mediante diversos medios de distribución." (sic.)  
+
+**3.** Conforme a la **Guía de Implementación**, los [Metadatos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Metadatos) de un **Recurso de Datos** son:
 
 Descriptor|Definición
 ---|---
