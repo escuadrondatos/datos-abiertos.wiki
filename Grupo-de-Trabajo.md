@@ -1,4 +1,4 @@
-Conforme a la [Guía de Implementación](https://github.com/escuadrondatos/BoK/wiki/Gu%C3%ADa-de-Implementación-de-la-Pol%C3%ADtica-de-Datos-Abiertos), el **Grupo de Trabajo** es conformado por el **Enlace Institucional** para coordinar la implementación de la [Política de Datos Abiertos] en toda la Institución.
+Conforme a la [Guía de Implementación](https://github.com/escuadrondatos/BoK/wiki/Gu%C3%ADa-de-Implementación-de-la-Pol%C3%ADtica-de-Datos-Abiertos) de la Política de Datos Abiertos, el **Grupo de Trabajo** es conformado por el **Enlace Institucional** para coordinar la implementación de la [Política de Datos Abiertos] en toda la Institución.
 
 Los **objetivos** del **Grupo de Trabajo** son:
 * Dar seguimiento a la implementación de la **Política de Datos Abiertos**; e
