@@ -3,7 +3,6 @@
 * [Administrador de Datos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Administrador-de-Datos)
 * [Aplicativo de Cómputo](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Aplicativo-de-C%C3%B3mputo)
 * [Catálogo de Datos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Cat%C3%A1logo-de-Datos)
-* [Cómputo en la Nube](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/C%C3%B3mputo-en-la-Nube)
 * [Conjunto de Datos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Conjunto-de-Datos)
 * [Dato](https://github.com/escuadrondatos/BoK/wiki/Dato)
 * [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos)
