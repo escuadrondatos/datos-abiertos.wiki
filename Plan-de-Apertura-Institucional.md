@@ -1,0 +1,6 @@
+Para efecto de la [Guía de Implementación](https://github.com/escuadrondatos/BoK/wiki/Gu%C3%ADa-de-Implementación-de-la-Pol%C3%ADtica-de-Datos-Abiertos) el **Plan de Apertura Institucional** es un programa formal de carácter público que debe actualizar anualmente cada una de las [Instituciones Obligadas](https://github.com/escuadrondatos/BoK/wiki/Instituciones-Obligadas-a-la-Pol%C3%ADtica-de-Datos-Abiertos), con las fechas comprometidas de publicación de los [Conjuntos de Datos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Conjunto-de-Datos) aprobados por el [Grupo de Trabajo](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Grupo-de-Trabajo).
+
+>El **Plan de Apertura Institucional puede ser actualizado por los funcionarios incluidos en el [Oficio de Designación](https://github.com/escuadrondatos/BoK-Datos-Abiertos/wiki/Oficio-de-Designaci%C3%B3n)** a través de la plataforma [ADELA](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/ADELA).
+
+***
+* **Guía de Implementación de la Política de Datos Abiertos** (2015-06-18) Diario Oficial de la Federación http://www.dof.gob.mx/nota_detalle.php?codigo=5397117&fecha=18/06/2015
