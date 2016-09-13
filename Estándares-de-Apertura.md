@@ -1,7 +1,7 @@
 
 
 **1.** Sobre [Metadatos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Metadatos):
-* [DCAT](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/DCAT): Vocabulario de Catálogo de Datos DCAT
+* [DCAT: Vocabulario de Catálogo de Datos DCAT](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/DCAT)
 
 **2.** Sobre **Datos Geográficos**:
 * [CCP]: Catálogo de Códigos Postales
