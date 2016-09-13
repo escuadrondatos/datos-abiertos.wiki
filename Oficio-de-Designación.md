@@ -2,5 +2,6 @@ Conforme a la [Guía de Implementación](https://github.com/escuadrondatos/BoK/w
 
 La designación se formaliza a través de un **Oficio de Designación** enviado a la Coordinación de la [Estrategia Digital Nacional], que deberá contener los siguientes datos de los funcionarios designados: (i) Título, nombre y cargo; (ii) Correo institucional; y (iii) Teléfono de contacto. Para este fin, se pone a disposición la [plantilla](http://mxabierto.github.io/guia/docs/oficio_designacion_enlace_administrador.docx) para el Oficio de Designación.
 
+***
 * **Guía de Implementación de la Política de Datos Abiertos** (2015-06-18) Diario Oficial de la Federación http://www.dof.gob.mx/nota_detalle.php?codigo=5397117&fecha=18/06/2015
 
