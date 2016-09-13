@@ -13,7 +13,7 @@
 * [Formato Abierto]
 * [Grupo de Trabajo](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Grupo-de-Trabajo)
 * [Información]
-* [Información de Interés Nacional]
+* [Información de Interés Nacional](https://github.com/escuadrondatos/BoK-Datos-Abiertos/wiki/Informaci%C3%B3n-de-Inter%C3%A9s-Nacional)
 * [Información Pública]
 * [Infraestructura Estratégica de Datos Abiertos]
 * [Instituciones Obligadas](https://github.com/escuadrondatos/BoK/wiki/Instituciones-Obligadas-a-la-Pol%C3%ADtica-de-Datos-Abiertos)
