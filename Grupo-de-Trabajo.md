@@ -7,7 +7,7 @@ Los **objetivos** del **Grupo de Trabajo** son:
 Las principales **funciones** del **Grupo de Trabajo** son:
 * Nombrar a un servidor público que fungirá como **Secretario Técnico**;
 * Asegurar el cumplimiento con la **Política de Datos Abiertos** y la normatividad aplicable en materia de [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos);
-* Asegurar la publicación y actualización de los **Datos Abiertos** de acuerdo a los tiempos establecidos en el [Plan de Apertura Institucional];
+* Asegurar la publicación y actualización de los **Datos Abiertos** de acuerdo a los tiempos establecidos en el [Plan de Apertura Institucional](https://github.com/escuadrondatos/BoK-Datos-Abiertos/wiki/Plan-de-Apertura-Institucional);
 * Asegurar las acciones de perfeccionamiento y mejora para la apertura de datos y asegurar los recursos requeridos en la [Institución Obligada](https://github.com/escuadrondatos/BoK/wiki/Instituciones-Obligadas-a-la-Pol%C3%ADtica-de-Datos-Abiertos) para este fin;
 * Asegurar la publicación y actualización del [Plan Institucional de Apertura] en el sitio de Internet de [datos.gob.mx](http://www.datos.gob.mx);
 * Atender en tiempo y forma las solicitudes de **Datos Abiertos** realizadas mediante [datos.gob.mx](http://www.datos.gob.mx);
