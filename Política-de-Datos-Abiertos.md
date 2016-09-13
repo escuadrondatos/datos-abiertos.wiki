@@ -1,4 +1,4 @@
-La **Política de Datos Abiertos** es una de las iniciativas del eje habilitador de [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos) de la **Estrategia Digital Nacional**, y por medio de su [Guía de Implementación](https://github.com/escuadrondatos/BoK/wiki/Gu%C3%ADa-de-Implementación-de-la-Pol%C3%ADtica-de-Datos-Abiertos), tiene como objetivo **posibilitar que la información en manos del gobierno se convierta en un bien público que impacte en el bienestar social y económico** .
+La **Política de Datos Abiertos** es una de las iniciativas del eje habilitador de [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos) de la **Estrategia Digital Nacional**. Por medio de su [Guía de Implementación](https://github.com/escuadrondatos/BoK/wiki/Gu%C3%ADa-de-Implementación-de-la-Pol%C3%ADtica-de-Datos-Abiertos), tiene como objetivo **posibilitar que la información en manos del gobierno se convierta en un bien público que impacte en el bienestar social y económico** .
 
 ***
 * **Estrategia Digital Nacional** (2013-11-30) Presidencia de la República http://cdn.mexicodigital.gob.mx/EstrategiaDigital.pdf
