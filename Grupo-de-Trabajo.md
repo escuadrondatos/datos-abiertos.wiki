@@ -11,8 +11,8 @@ Las principales **funciones** del **Grupo de Trabajo** son:
 * Asegurar las acciones de perfeccionamiento y mejora para la apertura de datos y asegurar los recursos requeridos en la [Institución Obligada](https://github.com/escuadrondatos/BoK/wiki/Instituciones-Obligadas-a-la-Pol%C3%ADtica-de-Datos-Abiertos) para este fin;
 * Asegurar la publicación y actualización del [Plan Institucional de Apertura] en el sitio de Internet de [datos.gob.mx](http://www.datos.gob.mx);
 * Atender en tiempo y forma las solicitudes de **Datos Abiertos** realizadas mediante [datos.gob.mx](http://www.datos.gob.mx);
-* Atender en tiempo y forma las recomendaciones que puedan ser realizadas por la Unidad de Gobierno Digital o la [CEDN] a través de diversos medios; y
-* Promover el uso de los [Estándares de Apertura] aplicables al proceso de generación y publicación de los **Datos Abiertos** dentro de la **Institución**.
+* Atender en tiempo y forma las recomendaciones que puedan ser realizadas por la Unidad de Gobierno Digital o la Coordinación de la [Estrategia Digital Nacional](https://github.com/escuadrondatos/BoK-Datos-Abiertos/wiki/Estrategia-Digital-Nacional) a través de diversos medios; y
+* Promover el uso de los [Estándares de Apertura](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Est%C3%A1ndares-de-Apertura) aplicables al proceso de generación y publicación de los **Datos Abiertos** dentro de la **Institución**.
 
 El **Grupo de Trabajo** esta **conformado** por:
 * El **[Enlace Institucional](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Enlace-Institucional)**;
