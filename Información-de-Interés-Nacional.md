@@ -4,9 +4,9 @@ Para efectos de la [Ley del Sistema Nacional de Información](https://github.com
 
 **2.** Resulte **necesaria para sustentar el diseño y la evaluación de las políticas públicas** de alcance nacional;
 
-**3.** Sea **generada en forma regular y periódica**, y
+**3.** Sea **generada en forma regular y periódica**;
 
-**4.** Se elabore **con base en una metodología científicamente sustentada**.
+**4.** Se elabore **con base en una metodología científicamente sustentada**; y
 
 **5.** Resulte necesaria para **prevenir y, en su caso, atender emergencias o catástrofes originadas por desastres naturales**, y aquélla que se deba generar en virtud de un **compromiso establecido en algún tratado internacional**.
 
