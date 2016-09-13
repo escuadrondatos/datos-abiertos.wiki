@@ -1,6 +1,6 @@
 En la **Guía de Implementación de la Política de Datos Abiertos** se establecen lineamientos a las [Instituciones Obligadas](https://github.com/escuadrondatos/BoK/wiki/Instituciones-Obligadas-a-la-Pol%C3%ADtica-de-Datos-Abiertos) para [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos) en sus procesos de generación, recolección, conversión, publicación, administración y actualización en [Formatos Abiertos]. Fue suscrita por la SFP el 18 de junio del 2015 en el DOF.
 
-Esta Guía de Implementación contiene 4 pasos básicos:
+La Guía de Implementación contiene 4 pasos básicos:
 
 **1.** [Planea]: Desarrollar y publicar un Plan de Apertura Institucional
 
