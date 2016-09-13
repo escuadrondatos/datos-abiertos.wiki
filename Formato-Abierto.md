@@ -8,7 +8,7 @@ Espaciales|Formatos **SHP** o **KML** aún cuando son propietarios, son los de m
 Textos|Formato **ODT** dicho formato forma parte del estándar ODF (Open Document File Format).
 Bases de Datos|Formato **SQLite** (Database File Format) compatible con software de bases de datos de código abierto.
 
-Adicionalmente, la **Guía de Implementación** considera la publicación complementaria de **Formatos de Uso Común** considerados en la clasificación [IATA], tales como:
+Adicionalmente, la **Guía de Implementación** considera la publicación complementaria de **Formatos de Uso Común** dentro de la clasificación [IATA], tales como:
 
 Formato|Datos|Descripción
 ---|---|---
