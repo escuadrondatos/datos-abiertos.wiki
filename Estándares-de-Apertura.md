@@ -22,6 +22,6 @@
 * [SI]: Sistema Internacional de Unidades
 
 **5.** Sobre **Información**:
-* [CAP]: Protocolo de Alerta Común
+* [CAP-2]: Protocolo de Alerta Común
 * [OCDS]: Estándar de Datos de Contrataciones Abiertas
 
