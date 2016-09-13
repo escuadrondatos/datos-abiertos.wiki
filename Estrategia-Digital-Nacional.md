@@ -9,4 +9,7 @@ Conforme al [Programa para un Gobierno Cercano y Moderno](https://github.com/esc
 La elaboración y aplicación de esta estrategia fue encomendada a la [Coordinación de Estrategia Digital Nacional](http://www.gob.mx/mexicodigital/) de la **Presidencia de la República**.
 
 ***
+* **Estrategia Digital Nacional** (2013-11-30) Presidencia de la República http://cdn.mexicodigital.gob.mx/EstrategiaDigital.pdf
+
 * **PROGRAMA para un Gobierno Cercano y Moderno 2013-2018** (2013-08-30) Diario Oficial de la Federación http://www.dof.gob.mx/nota_detalle.php?codigo=5312420&fecha=30/08/2013
+
