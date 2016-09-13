@@ -18,6 +18,7 @@
 * [Instituciones Obligadas](https://github.com/escuadrondatos/BoK/wiki/Instituciones-Obligadas-a-la-Pol%C3%ADtica-de-Datos-Abiertos)
 * [Inventario Institucional de Datos]
 * [Metadatos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Metadatos)
+* [Oficio de Designación]
 * [Plan de Apertura Institucional]
 * [Recurso de Datos]( https://github.com/escuadrondatos/BoK-Datos-Abiertos/wiki/Recurso-de-Datos)
 * [Secretario Técnico](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Secretario-T%C3%A9cnico)
