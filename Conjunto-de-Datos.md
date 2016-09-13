@@ -11,7 +11,7 @@ ds:keyword|Lista de términos clave separados por coma, que facilitarán al usua
 ds:modified*|Fecha y hora de la última modificación del Conjunto de Datos en formato [ISO-8601] (e.g. "2014-05-27T01:42:05-06:00").
 ds:contactPoint*|Nombre de la persona de contacto que atenderá dudas y comentarios sobre el Conjunto de Datos.
 ds:mbox*|Correo electrónico de contacto para atender dudas y comentarios sobre el Conjunto de Datos.
-ds:temporal|La fecha o fechas que cubren los datos en formato **ISO-8601** (e.g. "2013", "2010/2012", "2014-01/2014-04"). Si es un rango de fechas, deberán ordenarse ascendentemente.
+ds:temporal|La fecha o fechas que cubren los Datos en formato **ISO-8601** (e.g. "2013", "2010/2012", "2014-01/2014-04"). Si es un rango de fechas, deberán ordenarse ascendentemente.
 ds:spatial|El espacio geográfico que cubre el conjunto de datos. Puede ser una región, el nombre de un lugar, una clave del [CMGN] de INEGI, un polígono o un cuadro delimitador de coordenadas geográficas (bounding-box) en [GML] (e.g. "Baja California", "002", http://www.geonames.org/4017700/baja-california.html, "estatal", o "32.71,-112.32 27.99, -118.45").
 ds:landingPage*|Dirección electrónica para obtener mayor documentación o información sobre el conjunto de datos, como lo puede ser un manual, un sitio web, o un diccionario de datos. Este documento sirve como guía adicional para que el usuario entienda con mayor detalle los Datos.
 ds:accrualPeriodicity*|Frecuencia con la cual el Conjunto de Datos será publicado o actualizado (e.g. "irregular", "diario", "mensual", "anual").
