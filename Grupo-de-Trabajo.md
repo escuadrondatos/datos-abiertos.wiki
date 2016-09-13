@@ -14,7 +14,7 @@ Las principales **funciones** del **Grupo de Trabajo** son:
 * Atender en tiempo y forma las recomendaciones que puedan ser realizadas por la Unidad de Gobierno Digital o la [CEDN] a través de diversos medios; y
 * Promover el uso de los [Estándares de Apertura] aplicables al proceso de generación y publicación de los **Datos Abiertos** dentro de la **Institución**.
 
-El **Grupo de Trabajo** estará **conformado** por:
+El **Grupo de Trabajo** esta **conformado** por:
 * El **[Enlace Institucional](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Enlace-Institucional)**;
 * El **[Administrador de Datos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Administrador-de-Datos)**;
 * El **[Secretario Técnico](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Secretario-T%C3%A9cnico)**;
