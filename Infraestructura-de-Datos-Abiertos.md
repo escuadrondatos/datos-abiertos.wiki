@@ -2,3 +2,5 @@ Para efectos de la [Guía de Implementación](https://github.com/escuadrondatos/
 
 ***
 * **Guía de Implementación de la Política de Datos Abiertos** (2015-06-18) Diario Oficial de la Federación http://www.dof.gob.mx/nota_detalle.php?codigo=5397117&fecha=18/06/2015
+
+* **What is National Information Infrastructure?** (2013-07-28) Open Data Institute https://theodi.org/blog/what-national-information-infrastructure
