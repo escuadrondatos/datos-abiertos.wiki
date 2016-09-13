@@ -17,7 +17,7 @@
 * [IANA]: Tipos de Medios
 * [UTF-8]: Formato de Transformación Unicode
 
-**4.** Sobre **Interoperabilidad**:
+**4.** Sobre **Interoperabilidad** de Datos:
 * [ISO-8601]: Formatos de Fecha y Hora
 * [SI]: Sistema Internacional de Unidades
 
