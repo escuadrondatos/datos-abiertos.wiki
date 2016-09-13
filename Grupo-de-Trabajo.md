@@ -2,7 +2,7 @@ Conforme a la [Guía de Implementación](https://github.com/escuadrondatos/BoK/w
 
 Los **objetivos** del **Grupo de Trabajo** son:
 * Dar seguimiento a la implementación de la **Política de Datos Abiertos**; e
-* Impulsar el uso de Datos Abiertos dentro y fuera de la institución para generar impacto en la población.
+* Impulsar el uso de **Datos Abiertos** dentro y fuera de la institución para generar impacto en la población.
 
 Las principales **funciones** del **Grupo de Trabajo** son:
 * Nombrar a un servidor público que fungirá como **Secretario Técnico**;
