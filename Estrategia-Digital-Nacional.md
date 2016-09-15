@@ -1,8 +1,8 @@
-Las Políticas y Disposiciones previstas en la **Estrategia Digital Nacional son de observancia obligatoria en la Administración Pública Federal** en materia de tecnologías de información y comunicaciones, y en la seguridad de la información.
+**1.** Las Políticas y Disposiciones previstas en la **Estrategia Digital Nacional son de observancia obligatoria en la Administración Pública Federal** en materia de tecnologías de información y comunicaciones, y en la seguridad de la información.
 
-La elaboración y aplicación de esta estrategia fue encomendada a la [Coordinación de Estrategia Digital Nacional](http://www.gob.mx/mexicodigital/) de la **Presidencia de la República**. 
+**2.** La elaboración y aplicación de esta estrategia fue encomendada a la [Coordinación de Estrategia Digital Nacional](http://www.gob.mx/mexicodigital/) de la **Presidencia de la República**. 
 
-Conforme al [Programa para un Gobierno Cercano y Moderno](https://github.com/escuadrondatos/BoK/wiki/Programa-para-un-Gobierno-Cercano-y-Moderno) la **Estrategia Digital Nacional** se establece con el objetivo de acelerar la inserción de México en la Sociedad de la Información y del Conocimiento:
+**3.** Conforme al [Programa para un Gobierno Cercano y Moderno](https://github.com/escuadrondatos/BoK/wiki/Programa-para-un-Gobierno-Cercano-y-Moderno) la **Estrategia Digital Nacional** se establece con el objetivo de acelerar la inserción de México en la Sociedad de la Información y del Conocimiento:
 
 > * Impulsar un gobierno centrado en valores democráticos que contribuyan a construir una nueva relación entre la sociedad y el Estado centrada en el individuo y en su experiencia como usuario de los servicios públicos, con la finalidad de alcanzar los objetivos de las Metas Nacionales.
 
