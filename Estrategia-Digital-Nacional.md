@@ -1,4 +1,4 @@
-Las Políticas y Disposiciones previstas en la Estrategia Digital Nacional **son de observancia obligatoria en la Administración Pública Federal** en materia de tecnologías de información y comunicaciones, y en la seguridad de la información.
+Las Políticas y Disposiciones previstas en la **Estrategia Digital Nacional son de observancia obligatoria en la Administración Pública Federal** en materia de tecnologías de información y comunicaciones, y en la seguridad de la información.
 
 La elaboración y aplicación de esta estrategia fue encomendada a la [Coordinación de Estrategia Digital Nacional](http://www.gob.mx/mexicodigital/) de la **Presidencia de la República**. 
 
