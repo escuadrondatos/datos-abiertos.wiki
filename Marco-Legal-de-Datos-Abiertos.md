@@ -19,3 +19,5 @@ En México, el marco legal se hace referencia a la siguiente normatividad en mat
 **3.** Relacionada con el **intercambio** de **Datos**:
 
 * [Disposiciones Generales de la Ventanilla Única](https://github.com/escuadrondatos/BoK/wiki/Disposiciones-Generales-de-la-Ventanilla-Única)
+
+***
