@@ -5,9 +5,9 @@ Los **objetivos** del **Grupo de Trabajo** son:
 * Impulsar el uso de **Datos Abiertos** dentro y fuera de la institución para generar impacto en la población.
 
 El **Grupo de Trabajo** esta **conformado** por:
-* El **[Enlace Institucional](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Enlace-Institucional)**;
-* El **[Administrador de Datos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Administrador-de-Datos)**;
-* El **[Secretario Técnico](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Secretario-T%C3%A9cnico)**;
+* El [Enlace Institucional](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Enlace-Institucional);
+* El [Administrador de Datos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Administrador-de-Datos);
+* El [Secretario Técnico](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Secretario-T%C3%A9cnico);
 * El **Titular del Órgano Interno de Control**, responsable de dar seguimiento al cumplimiento de la normatividad vigente en materia de **Datos Abiertos**;
 * El **Titular de la Unidad de Transparencia**, responsable de velar la normatividad vigente en materia de transparencia, archivos, datos personales o confidenciales, de implementar procesos de [anonimización] y solicitar criterios para la protección de datos personales a la autoridad correspondiente cuando sea necesario; así como de priorizar la publicación de datos con alta demanda ciudadana;
 * **Titulares de las Áreas Generadoras**, responsables de asegurar la calidad, estandarización y actualización de los datos para ser publicados; y
