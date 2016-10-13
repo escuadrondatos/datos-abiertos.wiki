@@ -4,16 +4,6 @@ Los **objetivos** del **Grupo de Trabajo** son:
 * Dar seguimiento a la implementación de la **Política de Datos Abiertos**; e
 * Impulsar el uso de **Datos Abiertos** dentro y fuera de la institución para generar impacto en la población.
 
-Las principales **funciones** del **Grupo de Trabajo** son:
-* Nombrar a un servidor público que fungirá como **Secretario Técnico**;
-* Asegurar el cumplimiento con la **Política de Datos Abiertos** y la normatividad aplicable en materia de [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos);
-* Asegurar la publicación y actualización de los **Datos Abiertos** de acuerdo a los tiempos establecidos en el [Plan de Apertura Institucional](https://github.com/escuadrondatos/BoK-Datos-Abiertos/wiki/Plan-de-Apertura-Institucional);
-* Asegurar las acciones de perfeccionamiento y mejora para la apertura de datos y asegurar los recursos requeridos en la [Institución Obligada](https://github.com/escuadrondatos/BoK/wiki/Instituciones-Obligadas-a-la-Pol%C3%ADtica-de-Datos-Abiertos) para este fin;
-* Asegurar la publicación y actualización del **Plan de Apertura Institucional** en el sitio de Internet de [datos.gob.mx](http://www.datos.gob.mx);
-* Atender en tiempo y forma las solicitudes de **Datos Abiertos** realizadas mediante [datos.gob.mx](http://www.datos.gob.mx);
-* Atender en tiempo y forma las recomendaciones que puedan ser realizadas por la Unidad de Gobierno Digital o la Coordinación de la [Estrategia Digital Nacional](https://github.com/escuadrondatos/BoK-Datos-Abiertos/wiki/Estrategia-Digital-Nacional) a través de diversos medios; y
-* Promover el uso de los [Estándares de Apertura](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Est%C3%A1ndares-de-Apertura) aplicables al proceso de generación y publicación de los **Datos Abiertos** dentro de la **Institución**.
-
 El **Grupo de Trabajo** esta **conformado** por:
 * El **[Enlace Institucional](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Enlace-Institucional)**;
 * El **[Administrador de Datos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Administrador-de-Datos)**;
@@ -23,5 +13,14 @@ El **Grupo de Trabajo** esta **conformado** por:
 * **Titulares de las Áreas Generadoras**, responsables de asegurar la calidad, estandarización y actualización de los datos para ser publicados; y
 * El **Enlace de Comunicación Digital** de la **Institución**, responsable de integrar una estrategia de comunicación respecto a la publicación de datos prioritarios y de informar al Grupo de Trabajo sobre el sentimiento ciudadano en redes sociales y otros medios.
 
+Las principales **funciones** del **Grupo de Trabajo** son:
+* Nombrar a un servidor público que fungirá como **Secretario Técnico**;
+* Asegurar el cumplimiento con la **Política de Datos Abiertos** y la normatividad aplicable en materia de [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos);
+* Asegurar la publicación y actualización de los **Datos Abiertos** de acuerdo a los tiempos establecidos en el [Plan de Apertura Institucional](https://github.com/escuadrondatos/BoK-Datos-Abiertos/wiki/Plan-de-Apertura-Institucional);
+* Asegurar las acciones de perfeccionamiento y mejora para la apertura de datos y asegurar los recursos requeridos en la [Institución Obligada](https://github.com/escuadrondatos/BoK/wiki/Instituciones-Obligadas-a-la-Pol%C3%ADtica-de-Datos-Abiertos) para este fin;
+* Asegurar la publicación y actualización del **Plan de Apertura Institucional** en el sitio de Internet de [datos.gob.mx](http://www.datos.gob.mx);
+* Atender en tiempo y forma las solicitudes de **Datos Abiertos** realizadas mediante [datos.gob.mx](http://www.datos.gob.mx);
+* Atender en tiempo y forma las recomendaciones que puedan ser realizadas por la Unidad de Gobierno Digital o la Coordinación de la [Estrategia Digital Nacional](https://github.com/escuadrondatos/BoK-Datos-Abiertos/wiki/Estrategia-Digital-Nacional) a través de diversos medios; y
+* Promover el uso de los [Estándares de Apertura](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Est%C3%A1ndares-de-Apertura) aplicables al proceso de generación y publicación de los **Datos Abiertos** dentro de la **Institución**.
 ***
 * **Guía de Implementación de la Política de Datos Abiertos** (2015-06-18) Diario Oficial de la Federación http://www.dof.gob.mx/nota_detalle.php?codigo=5397117&fecha=18/06/2015
