@@ -1,0 +1,23 @@
+La **Minuta de Instalación** es el documento donde se formaliza la conformación del [Grupo de Trabajo](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Grupo-de-Trabajo) o [Subgrupo de Fomento] de la Institución. Esta **Minuta de Instalación** deberá contener al menos los siguientes elementos: (i) **Fecha de Celebración**, (ii) **Orden del Día**, (iii) **Acuerdos**, y (iv) la **Lista de Asistentes** firmada.
+
+Para el [Grupo de Trabajo](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Grupo-de-Trabajo) se recomienda incluir en la **Orden del Día**:
+
+* [Presentación Introductoria](http://datos.gob.mx/blog/que-son-los-datos-abiertos?category=casos-de-uso&tag=educacion) a los [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos);
+* Presentación y toma de conocimiento de [Roles y Responsabilidades];
+* Presentación y toma de conocimiento de las [Reglas de Operación] para el [Grupo de Trabajo](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Grupo-de-Trabajo);
+* Designación del [Secretario Técnico]();
+* Verificación y aceptación de los [Representantes Técnicos](); y
+* Presentación y aceptación del [Programa de Trabajo] anual de la Institución.
+
+
+Para el [Subgrupo de Fomento] se recomienda incluir en la **Orden del Día**:
+
+* [Presentación Introductoria](http://datos.gob.mx/blog/que-son-los-datos-abiertos?category=casos-de-uso&tag=educacion) a los [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos);
+* Presentación y toma de conocimiento de [Roles y Responsabilidades];
+* Presentación y toma de conocimiento de las [Reglas de Operación] para el [Subgrupo de Fomento]
+* Designación del [Secretario Técnico]();
+* Verificación y aceptación de los [Representantes Técnicos](); y
+* Presentación y aceptación del [Programa de Trabajo] anual del [Subgrupo de Fomento].
+
+***
+* **Guía de Implementación de la Política de Datos Abiertos** (2015-06-18) Diario Oficial de la Federación http://www.dof.gob.mx/nota_detalle.php?codigo=5397117&fecha=18/06/2015
