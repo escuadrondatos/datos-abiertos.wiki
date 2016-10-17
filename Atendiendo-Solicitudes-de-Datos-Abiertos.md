@@ -1,0 +1,15 @@
+Con base en ejercicios de participación ciudadana realizados por la [Coordinación de Estrategia Digital Nacional](http://www.gob.mx/mexicodigital/) a través de diversos medios para conocer la demanda ciudadana, se determinan las **Solicitudes de Datos Abiertos** dirigidas a las [Instituciones Obligadas](https://github.com/escuadrondatos/BoK/wiki/Instituciones-Obligadas-a-la-Pol%C3%ADtica-de-Datos-Abiertos) al cumplimiento de la [Política de Datos Abiertos](https://github.com/escuadrondatos/BoK-Datos-Abiertos/wiki/Pol%C3%ADtica-de-Datos-Abiertos).
+
+La [Guía de Implementación](https://github.com/escuadrondatos/datos-abiertos/wiki/Gu%C3%ADa-de-Implementaci%C3%B3n-de-la-Pol%C3%ADtica-de-Datos-Abiertos) establece el siguiente proceso de atención:
+
+1. Las **Solicitudes de Datos Abiertos** serán remitidas al correo electrónico a los responsables de cada [Conjunto de Datos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Conjunto-de-Datos) o en su caso al [Administrador de Datos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Administrador-de-Datos) Abiertos;
+2. El [Administrador de Datos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Administrador-de-Datos) deberá consultar a las [Áreas Generadoras](https://github.com/escuadrondatos/datos-abiertos/wiki/%C3%81rea-Generadora-de-Datos) sobre la disponibilidad de los [Datos](https://github.com/escuadrondatos/BoK/wiki/Dato) solicitados y si la consulta procede o no de acuerdo a la existencia de los [Datos](https://github.com/escuadrondatos/BoK/wiki/Dato);
+3. De tener una respuesta afirmativa, el [Administrador de Datos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Administrador-de-Datos) dará respuesta a la solicitud especificando la fecha estimada de publicación de los datos en [datos.gob.mx](http://www.datos.gob.mx), en el [Plan de Apertura](https://github.com/escuadrondatos/BoK-Datos-Abiertos/wiki/Plan-de-Apertura-Institucional); y,
+4. De tener respuesta negativa, el [Administrador de Datos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Administrador-de-Datos) dará respuesta a la solicitud con el fundamento.
+
+Las [Instituciones Obligadas](https://github.com/escuadrondatos/BoK/wiki/Instituciones-Obligadas-a-la-Pol%C3%ADtica-de-Datos-Abiertos) deberán responder a las solicitudes, reportes ciudadanos y preguntas en el foro de [datos.gob.mx](http://www.datos.gob.mx) en un periodo de **20 días hábiles** a partir de que se informen al [Administrador de Datos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Administrador-de-Datos).
+
+Todas las **Solicitudes de Datos Abiertos**, su estatus dentro de las Instituciones y las respuestas a las mismas serán publicadas en [datos.gob.mx](http://www.datos.gob.mx).
+
+***
+* **Guía de Implementación de la Política de Datos Abiertos** (2015-06-18) Diario Oficial de la Federación http://www.dof.gob.mx/nota_detalle.php?codigo=5397117&fecha=18/06/2015
