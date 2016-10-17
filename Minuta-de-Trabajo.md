@@ -1,4 +1,4 @@
-La **Minuta de Trabajo** es el documento donde se formaliza la actividad del [Grupo de Trabajo](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Grupo-de-Trabajo) o [Subgrupo de Fomento] de la Institución. La **Minuta de Trabajo** deberá contener al menos los siguientes elementos: (i) **Fecha de Celebración**, (ii) **Orden del Día**, (iii) **Acuerdos**, y (iv) la **Lista de Asistentes** firmada.
+La **Minuta de Trabajo** es el documento donde se formaliza la actividad del [Grupo de Trabajo](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Grupo-de-Trabajo) o [Subgrupo de Fomento](https://github.com/escuadrondatos/datos-abiertos/wiki/Subgrupo-de-Fomento-al-Uso) de la Institución. La **Minuta de Trabajo** deberá contener al menos los siguientes elementos: (i) **Fecha de Celebración**, (ii) **Orden del Día**, (iii) **Acuerdos**, y (iv) la **Lista de Asistentes** firmada.
 
 Para el [Grupo de Trabajo](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Grupo-de-Trabajo) se recomienda incluir en la **Orden del Día**:
 
@@ -15,7 +15,7 @@ Para el [Subgrupo de Fomento] se recomienda incluir en la **Orden del Día**:
 * Reporte de disponibilidad y uso de los [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos) de la Institución;
 * Reporte de atención de las [Recomendaciones] y [Solicitudes de Datos Abiertos];
 * Presentación y discusión de propuestas de mejora a la oferta de [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos) de la Institución; y
-* Seguimiento a acuerdos del [Subgrupo de Fomento].
+* Seguimiento a acuerdos del [Subgrupo de Fomento](https://github.com/escuadrondatos/datos-abiertos/wiki/Subgrupo-de-Fomento-al-Uso).
 
 Las **Minutas de Trabajo** podrán ser cargadas directamente en la Plataforma [ADELA](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/ADELA) por el [Enlace Institucional](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Enlace-Institucional).
 
