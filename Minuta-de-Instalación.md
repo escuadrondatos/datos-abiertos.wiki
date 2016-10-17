@@ -10,7 +10,7 @@ Para el [Grupo de Trabajo](https://github.com/escuadrondatos/BoK-datos-abiertos/
 * Presentación y aceptación del [Programa de Trabajo] anual de la Institución.
 
 
-Para el [Subgrupo de Fomento] se recomienda incluir en la **Orden del Día**:
+Para el [Subgrupo de Fomento](https://github.com/escuadrondatos/datos-abiertos/wiki/Subgrupo-de-Fomento-al-Uso) se recomienda incluir en la **Orden del Día**:
 
 * [Presentación Introductoria](http://datos.gob.mx/blog/que-son-los-datos-abiertos?category=casos-de-uso&tag=educacion) a los [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos);
 * Presentación y toma de conocimiento de [Roles y Responsabilidades];
