@@ -1,4 +1,4 @@
-
+De acuerdo a la definición establecida en el [Open Data Charter](http://opendatacharter.net/), los **Estándares de Apertura** pueden ser tanto para **Archivos** como para [Datos](https://github.com/escuadrondatos/BoK/wiki/Dato). En general, los estándares para **Archivos** son **legibles por máquina** y pueden ser permanentemente usados junto con otros archivos y entre organizaciones (e.g. CSV, JSON, XML entre otros). Los estándares de [Datos](https://github.com/escuadrondatos/BoK/wiki/Dato) consisten regularmente en lineamientos que definen la forma en la que los [Datos](https://github.com/escuadrondatos/BoK/wiki/Dato) deben ser recolectados o registrados, soportando la comparabilidad e **interoperabilidad** entre [Conjuntos de Datos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Conjunto-de-Datos) (e.g. GTFS, CAP, OCDS). A continuación se presentan los **Estándares de Apertura** de uso más frecuente:
 
 **1.** Sobre [Metadatos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Metadatos):
 * [DCAT: Vocabulario de Catálogo de Datos DCAT](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/DCAT)
@@ -26,3 +26,6 @@
 * [OCDS]: Estándar de Datos de Contrataciones Abiertas
 * [GTFS]: Especificación General de Fuentes de Transporte
 
+***
+
+* **Definition of Key Terms** (en línea) Open Data Charter Resource Centre: http://opendatacharter.net/resource/definition-key-terms
