@@ -22,3 +22,5 @@ Epecificaciones mínimas para almacenamiento en el **site** de la Institución:
 * Medidas contra ataques de Negación de Servicios (DoS).
 
 En este último caso, es importante **monitorear periódicamente la demanda** sobre la infraestructura de la Institución para adecuar oportunamente los requerimientos.
+
+***
