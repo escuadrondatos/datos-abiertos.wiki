@@ -19,5 +19,7 @@ Para el [Subgrupo de Fomento] se recomienda incluir en la **Orden del Día**:
 * Verificación y aceptación de los [Representantes Técnicos](); y
 * Presentación y aceptación del [Programa de Trabajo] anual del [Subgrupo de Fomento].
 
+La **Minuta de Instalación** podrá ser cargadas directamente en la Plataforma [ADELA](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/ADELA) por el [Enlace Institucional](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Enlace-Institucional).
+
 ***
 * **Guía de Implementación de la Política de Datos Abiertos** (2015-06-18) Diario Oficial de la Federación http://www.dof.gob.mx/nota_detalle.php?codigo=5397117&fecha=18/06/2015
