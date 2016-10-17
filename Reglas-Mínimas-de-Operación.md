@@ -1,0 +1,12 @@
+A continuación se presenta un ejemplo de algunas **Reglas de Operación** para el [Grupo de Trabajo](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Grupo-de-Trabajo), que pueden ser adecuadas a las prácticas específicas de cada Institución:
+
+* **Convocatoria**: La convocatoria a sesiones ordinarias será formulada por el [Enlace Institucional](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Enlace-Institucional) con una antelación no menor a cinco días hábiles y se celebrarán en el lugar que se determine de acuerdo con la modalidad de las actividades previstas. Ésta deberá expedirse por escrito, anexando el orden del día respectivo;
+
+* **Quorum**: La reunión del [Grupo de Trabajo](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Grupo-de-Trabajo) se iniciará cuando se encuentren presentes al menos la mitad más uno de sus integrantes. En caso de no contar con el quórum requerido, después de un tiempo razonable se hará una segunda llamada y se iniciará la reunión con los presentes. En ambos casos, deberán estar presentes por lo menos el [Enlace Institucional](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Enlace-Institucional), el [Administrador de Datos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Administrador-de-Datos) y el [Secretario Técnico];
+
+* **Votación**: Las decisiones se tomarán por mayoría de votos de los asistentes a la reunión y el [Enlace Institucional](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Enlace-Institucional) tendrá voto de calidad; y
+
+* **Sesión Extraordinaria**: En caso de ser necesario se reunirán en forma extraordinaria cuando algún asunto de su competencia así lo exija, a solicitud [Enlace Institucional](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Enlace-Institucional) o del [Secretario Técnico] junto con algún otro miembro Titular. La convocatoria a reuniones extraordinarias del [Grupo de Trabajo](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Grupo-de-Trabajo) será formulada por el [Enlace Institucional](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Enlace-Institucional).
+
+***
+* **Guía de Implementación de la Política de Datos Abiertos** (2015-06-18) Diario Oficial de la Federación http://www.dof.gob.mx/nota_detalle.php?codigo=5397117&fecha=18/06/2015
