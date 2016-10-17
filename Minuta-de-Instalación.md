@@ -1,4 +1,4 @@
-La **Minuta de Instalación** es el documento donde se formaliza la conformación del [Grupo de Trabajo](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Grupo-de-Trabajo) o [Subgrupo de Fomento] de la Institución. Esta **Minuta de Instalación** deberá contener al menos los siguientes elementos: (i) **Fecha de Celebración**, (ii) **Orden del Día**, (iii) **Acuerdos**, y (iv) la **Lista de Asistentes** firmada.
+La **Minuta de Instalación** es el documento donde se formaliza la conformación del [Grupo de Trabajo](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Grupo-de-Trabajo) o [Subgrupo de Fomento](https://github.com/escuadrondatos/datos-abiertos/wiki/Subgrupo-de-Fomento-al-Uso) de la Institución. Esta **Minuta de Instalación** deberá contener al menos los siguientes elementos: (i) **Fecha de Celebración**, (ii) **Orden del Día**, (iii) **Acuerdos**, y (iv) la **Lista de Asistentes** firmada.
 
 Para el [Grupo de Trabajo](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Grupo-de-Trabajo) se recomienda incluir en la **Orden del Día**:
 
@@ -14,10 +14,10 @@ Para el [Subgrupo de Fomento](https://github.com/escuadrondatos/datos-abiertos/w
 
 * [Presentación Introductoria](http://datos.gob.mx/blog/que-son-los-datos-abiertos?category=casos-de-uso&tag=educacion) a los [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos);
 * Presentación y toma de conocimiento de [Roles y Responsabilidades];
-* Presentación y toma de conocimiento de las [Reglas de Operación] para el [Subgrupo de Fomento]
-* Designación del [Secretario Técnico]();
-* Verificación y aceptación de los [Representantes Técnicos](); y
-* Presentación y aceptación del [Programa de Trabajo] anual del [Subgrupo de Fomento].
+* Presentación y toma de conocimiento de las [Reglas de Operación] para el [Subgrupo de Fomento](https://github.com/escuadrondatos/datos-abiertos/wiki/Subgrupo-de-Fomento-al-Uso)
+* Designación del [Secretario Técnico];
+* Verificación y aceptación de los [Representantes Técnicos]; y
+* Presentación y aceptación del [Programa de Trabajo] anual del [Subgrupo de Fomento](https://github.com/escuadrondatos/datos-abiertos/wiki/Subgrupo-de-Fomento-al-Uso).
 
 La **Minuta de Instalación** podrá ser cargada directamente en la Plataforma [ADELA](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/ADELA) por el [Enlace Institucional](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Enlace-Institucional).
 
