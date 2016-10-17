@@ -19,6 +19,7 @@
 **4.** Sobre **Interoperabilidad** de Datos:
 * [ISO-8601]: Formatos de Fecha y Hora
 * [SI]: Sistema Internacional de Unidades
+* [ISO-4271]: Códigos de Moneda
 
 **5.** Sobre **Información Pública**:
 * [CAP-2]: Protocolo de Alerta Común
