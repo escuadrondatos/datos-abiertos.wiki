@@ -9,7 +9,5 @@ La [Guía de Implementación](https://github.com/escuadrondatos/datos-abiertos/w
 
 Las [Instituciones Obligadas](https://github.com/escuadrondatos/BoK/wiki/Instituciones-Obligadas-a-la-Pol%C3%ADtica-de-Datos-Abiertos) deberán responder a las solicitudes en un periodo de **20 días hábiles** a partir de que se informen al [Administrador de Datos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Administrador-de-Datos).
 
-Todas las **Solicitudes de Datos Abiertos**, su estatus dentro de las Instituciones y las respuestas a las mismas serán publicadas en [datos.gob.mx](http://www.datos.gob.mx).
-
 ***
 * **Guía de Implementación de la Política de Datos Abiertos** (2015-06-18) Diario Oficial de la Federación http://www.dof.gob.mx/nota_detalle.php?codigo=5397117&fecha=18/06/2015
