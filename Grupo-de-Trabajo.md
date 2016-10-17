@@ -4,7 +4,7 @@ Los **objetivos** del **Grupo de Trabajo** son:
 * Dar seguimiento a la implementación de la [Política de Datos Abiertos](https://github.com/escuadrondatos/BoK-Datos-Abiertos/wiki/Pol%C3%ADtica-de-Datos-Abiertos); e
 * Impulsar el uso de [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos) dentro y fuera de la institución para generar impacto en la población.
 
-El **Grupo de Trabajo** esta **conformado** por los siguientes funcionarios y sus respectivos [Representantes Técnicos]:
+El **Grupo de Trabajo** esta **conformado** por los siguientes funcionarios y sus respectivos [Representantes Técnicos](https://github.com/escuadrondatos/datos-abiertos/wiki/Representante-T%C3%A9cnico):
 * El [Enlace Institucional](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Enlace-Institucional);
 * El [Administrador de Datos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Administrador-de-Datos);
 * El [Secretario Técnico](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Secretario-T%C3%A9cnico);
