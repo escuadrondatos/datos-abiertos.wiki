@@ -1,0 +1,3 @@
+Un **Diccionario de Datos** es un tipo de [Metadato](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Metadatos) que contiene la descripción, características lógicas y puntuales de los [Datos](https://github.com/escuadrondatos/BoK/wiki/Dato) que se utilizan en los [Conjunto de Datos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Conjunto-de-Datos) publicados como [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos) donde se incluye el nombre, descripción, alias, contenido y organización.
+
+***
