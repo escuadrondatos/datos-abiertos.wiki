@@ -2,14 +2,14 @@ La [Coordinación de Estrategia Digital Nacional](http://www.gob.mx/mexicodigita
 
 **1.** **Recomendaciones generales**:
 * Recomendaciones en materia de accesibilidad a los [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos);
-* Recomendaciones uso de [Estándares de Apertura](https://github.com/escuadrondatos/datos-abiertos/wiki/Est%C3%A1ndares-de-Apertura);
-* Recomendaciones sobre la **disponibilidad** de las URL;
+* Recomendaciones uso de [Estándares de Apertura](https://github.com/escuadrondatos/datos-abiertos/wiki/Est%C3%A1ndares-de-Apertura); y
+* Recomendaciones sobre la **disponibilidad** de las URLs.
 
 **2.** **Actividades pendientes**: 
 * Recomendaciones sobre las **Designaciones**;
 * Recomendaciones emitidas por el [Subgrupo de Fomento](https://github.com/escuadrondatos/datos-abiertos/wiki/Subgrupo-de-Fomento-al-Uso) al Uso;
 * Recomendaciones y acciones pendientes en el [Plan de Apertura](https://github.com/escuadrondatos/BoK-Datos-Abiertos/wiki/Plan-de-Apertura-Institucional); y
-* Recomendaciones respecto a cómo incrementar el uso de datos abiertos dentro y fuera de la Institución.
+* Recomendaciones respecto a cómo incrementar el uso de [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos) dentro y fuera de la Institución.
 
 Las [Instituciones Obligadas](https://github.com/escuadrondatos/BoK/wiki/Instituciones-Obligadas-a-la-Pol%C3%ADtica-de-Datos-Abiertos) deberán atender todas las **Recomendaciones** y actividades pendientes informadas por la [Coordinación de Estrategia Digital Nacional](http://www.gob.mx/mexicodigital/)  como sea pertinente. 
 
