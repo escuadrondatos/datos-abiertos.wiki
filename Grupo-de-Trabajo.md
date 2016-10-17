@@ -14,7 +14,7 @@ El **Grupo de Trabajo** esta **conformado** por los siguientes funcionarios y su
 * El **Enlace de Comunicación Digital** de la **Institución**, responsable de integrar una estrategia de comunicación respecto a la publicación de datos prioritarios y de informar al Grupo de Trabajo sobre el sentimiento ciudadano en redes sociales y otros medios.
 
 Las principales **funciones** del **Grupo de Trabajo** son:
-* Nombrar a un servidor público que fungirá como [Secretario Técnico];
+* Nombrar a un servidor público que fungirá como [Secretario Técnico](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Secretario-T%C3%A9cnico);
 * Asegurar el cumplimiento con la [Política de Datos Abiertos](https://github.com/escuadrondatos/BoK-Datos-Abiertos/wiki/Pol%C3%ADtica-de-Datos-Abiertos) y la normatividad aplicable en materia de [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos);
 * Asegurar la publicación y actualización de los [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos) de acuerdo a los tiempos establecidos en el [Plan de Apertura Institucional](https://github.com/escuadrondatos/BoK-Datos-Abiertos/wiki/Plan-de-Apertura-Institucional);
 * Asegurar las acciones de perfeccionamiento y mejora para la apertura de datos y asegurar los recursos requeridos en la [Institución Obligada](https://github.com/escuadrondatos/BoK/wiki/Instituciones-Obligadas-a-la-Pol%C3%ADtica-de-Datos-Abiertos) para este fin;
