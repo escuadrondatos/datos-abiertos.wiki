@@ -10,7 +10,7 @@ El **Subgrupo de Fomento** esta **conformado** por los siguientes participantes:
 * El [Secretario Técnico](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Secretario-T%C3%A9cnico);
 * [Representantes Ciudadanos](https://github.com/escuadrondatos/datos-abiertos/wiki/Representante-Ciudadano) al menos uno de la sociedad civil, uno del sector privado y uno de la academia, ligados al sector que representa la institución y conocimiento sobre el valor potencial del uso de Datos Abiertos;
 * [Representantes Técnicos](https://github.com/escuadrondatos/datos-abiertos/wiki/Representante-T%C3%A9cnico) de las [Áreas Generadoras](https://github.com/escuadrondatos/datos-abiertos/wiki/%C3%81rea-Generadora-de-Datos) de [Datos](https://github.com/escuadrondatos/BoK/wiki/Dato) en la Institución;
-* [Representante Técnico] del [Administrador de Datos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Administrador-de-Datos) Abiertos; y
+* [Representante Técnico](https://github.com/escuadrondatos/datos-abiertos/wiki/Representante-T%C3%A9cnico) del [Administrador de Datos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Administrador-de-Datos) Abiertos; y
 * [Representantes Técnicos](https://github.com/escuadrondatos/datos-abiertos/wiki/Representante-T%C3%A9cnico) de [Áreas Generadoras](https://github.com/escuadrondatos/datos-abiertos/wiki/%C3%81rea-Generadora-de-Datos) prioritarias en Instituciones sectorizadas, cuando se considere pertinente.
 
 Las principales **funciones** del **Subgrupo de Fomento** son:
