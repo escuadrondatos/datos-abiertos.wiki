@@ -20,7 +20,7 @@ Las principales **funciones** del **Subgrupo de Fomento** son:
 * Identificación de acciones para mejorar la calidad de los [Datos Abiertos](https://github.com/escuadrondatos/datos-abiertos/wiki/Datos-Abiertos) de la institución y su sector coordinado;
 * Identificar [Estándares de Apertura](https://github.com/escuadrondatos/datos-abiertos/wiki/Est%C3%A1ndares-de-Apertura) que permitan incrementar la interoperabilidad y uso de los [Datos Abiertos](https://github.com/escuadrondatos/datos-abiertos/wiki/Datos-Abiertos) y su sector coordinado;
 * Identificar posibles proyectos de uso de los [Datos Abiertos](https://github.com/escuadrondatos/datos-abiertos/wiki/Datos-Abiertos) por parte de la Institución o los sectores interesados; y
-* Realizar [Recomendaciones] respecto a cómo incrementar el uso de [Datos Abiertos](https://github.com/escuadrondatos/datos-abiertos/wiki/Datos-Abiertos) dentro y fuera de la institución al [Grupo de Trabajo](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Grupo-de-Trabajo) de [Datos Abiertos](https://github.com/escuadrondatos/datos-abiertos/wiki/Datos-Abiertos).
+* Realizar [Recomendaciones](https://github.com/escuadrondatos/datos-abiertos/wiki/Atendiendo-Recomendaciones-de-Datos-Abiertos) respecto a cómo incrementar el uso de [Datos Abiertos](https://github.com/escuadrondatos/datos-abiertos/wiki/Datos-Abiertos) dentro y fuera de la institución al [Grupo de Trabajo](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Grupo-de-Trabajo) de [Datos Abiertos](https://github.com/escuadrondatos/datos-abiertos/wiki/Datos-Abiertos).
 
 ***
 * **Guía de Implementación de la Política de Datos Abiertos** (2015-06-18) Diario Oficial de la Federación http://www.dof.gob.mx/nota_detalle.php?codigo=5397117&fecha=18/06/2015
