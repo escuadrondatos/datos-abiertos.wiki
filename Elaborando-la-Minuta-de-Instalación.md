@@ -7,7 +7,7 @@ Para el [Grupo de Trabajo](https://github.com/escuadrondatos/BoK-datos-abiertos/
 * Presentación y toma de conocimiento de las [Reglas de Operación](https://github.com/escuadrondatos/datos-abiertos/wiki/Reglas-M%C3%ADnimas-de-Operaci%C3%B3n) para el [Grupo de Trabajo](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Grupo-de-Trabajo);
 * Designación del [Secretario Técnico](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Secretario-T%C3%A9cnico);
 * Verificación y aceptación de los [Representantes Técnicos](https://github.com/escuadrondatos/datos-abiertos/wiki/Representante-T%C3%A9cnico); y
-* Presentación y aceptación del [Programa de Trabajo] anual de la Institución.
+* Presentación y aceptación del [Programa de Actividades](https://github.com/escuadrondatos/datos-abiertos/wiki/Elaborando-un-Programa-de-Actividades) de la Institución.
 
 
 Para el [Subgrupo de Fomento](https://github.com/escuadrondatos/datos-abiertos/wiki/Subgrupo-de-Fomento-al-Uso) se recomienda incluir en la **Orden del Día**:
