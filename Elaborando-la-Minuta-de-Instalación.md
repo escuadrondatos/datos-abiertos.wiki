@@ -7,7 +7,7 @@ Para el [Grupo de Trabajo](https://github.com/escuadrondatos/BoK-datos-abiertos/
 * Presentación y toma de conocimiento de las [Reglas de Operación](https://github.com/escuadrondatos/datos-abiertos/wiki/Reglas-M%C3%ADnimas-de-Operaci%C3%B3n) para el [Grupo de Trabajo](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Grupo-de-Trabajo);
 * Designación del [Secretario Técnico](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Secretario-T%C3%A9cnico);
 * Verificación y aceptación de los [Representantes Técnicos](https://github.com/escuadrondatos/datos-abiertos/wiki/Representante-T%C3%A9cnico); y
-* Presentación y aceptación del [Programa de Actividades](https://github.com/escuadrondatos/datos-abiertos/wiki/Elaborando-un-Programa-de-Actividades) de la Institución.
+* Presentación y discusión del [Programa de Actividades](https://github.com/escuadrondatos/datos-abiertos/wiki/Elaborando-un-Programa-de-Actividades) de la Institución.
 
 
 Para el [Subgrupo de Fomento](https://github.com/escuadrondatos/datos-abiertos/wiki/Subgrupo-de-Fomento-al-Uso) se recomienda incluir en la **Orden del Día**:
@@ -17,7 +17,7 @@ Para el [Subgrupo de Fomento](https://github.com/escuadrondatos/datos-abiertos/w
 * Presentación y toma de conocimiento de las [Reglas de Operación](https://github.com/escuadrondatos/datos-abiertos/wiki/Reglas-M%C3%ADnimas-de-Operaci%C3%B3n) para el [Subgrupo de Fomento](https://github.com/escuadrondatos/datos-abiertos/wiki/Subgrupo-de-Fomento-al-Uso)
 * Designación del [Secretario Técnico](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Secretario-T%C3%A9cnico);
 * Verificación y aceptación de los [Representantes Técnicos](https://github.com/escuadrondatos/datos-abiertos/wiki/Representante-T%C3%A9cnico); y
-* Presentación y aceptación del [Programa de Actividades](https://github.com/escuadrondatos/datos-abiertos/wiki/Elaborando-un-Programa-de-Actividades) del [Subgrupo de Fomento](https://github.com/escuadrondatos/datos-abiertos/wiki/Subgrupo-de-Fomento-al-Uso).
+* Presentación y discusión del [Programa de Actividades](https://github.com/escuadrondatos/datos-abiertos/wiki/Elaborando-un-Programa-de-Actividades) del [Subgrupo de Fomento](https://github.com/escuadrondatos/datos-abiertos/wiki/Subgrupo-de-Fomento-al-Uso).
 
 La **Minuta de Instalación** podrá ser cargada directamente en la Plataforma [ADELA](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/ADELA) por el [Enlace Institucional](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Enlace-Institucional).
 
