@@ -5,7 +5,7 @@ Para el [Grupo de Trabajo](https://github.com/escuadrondatos/BoK-datos-abiertos/
 * Reporte del cumplimiento de la [Política de Datos Abiertos](https://github.com/escuadrondatos/BoK-Datos-Abiertos/wiki/Pol%C3%ADtica-de-Datos-Abiertos);
 * Reporte de disponibilidad y uso de los [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos) de la Institución;
 * Presentación de acciones realizadas de [Calidad de Datos] y [Promoción];
-* Atención de [Recomendaciones] y [Solicitudes de Datos Abiertos](https://github.com/escuadrondatos/datos-abiertos/wiki/Atendiendo-Solicitudes-de-Datos-Abiertos);
+* Atención de [Recomendaciones](https://github.com/escuadrondatos/datos-abiertos/wiki/Atendiendo-Recomendaciones-de-Datos-Abiertos) y [Solicitudes de Datos Abiertos](https://github.com/escuadrondatos/datos-abiertos/wiki/Atendiendo-Solicitudes-de-Datos-Abiertos);
 * Propuestas de modificación al [Plan de Apertura](https://github.com/escuadrondatos/BoK-Datos-Abiertos/wiki/Plan-de-Apertura-Institucional) y [Catálogo de Datos](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Cat%C3%A1logo-de-Datos); y
 * Seguimiento a acuerdos del [Grupo de Trabajo](https://github.com/escuadrondatos/BoK-datos-abiertos/wiki/Grupo-de-Trabajo).
 
@@ -13,7 +13,7 @@ Para el [Subgrupo de Fomento] se recomienda incluir en la **Orden del Día**:
 
 * Reporte de publicación conforme al [Plan de Apertura](https://github.com/escuadrondatos/BoK-Datos-Abiertos/wiki/Plan-de-Apertura-Institucional) Institucional;
 * Reporte de disponibilidad y uso de los [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos) de la Institución;
-* Reporte de atención de las [Recomendaciones] y [Solicitudes de Datos Abiertos](https://github.com/escuadrondatos/datos-abiertos/wiki/Atendiendo-Solicitudes-de-Datos-Abiertos);
+* Reporte de atención de las [Recomendaciones](https://github.com/escuadrondatos/datos-abiertos/wiki/Atendiendo-Recomendaciones-de-Datos-Abiertos) y [Solicitudes de Datos Abiertos](https://github.com/escuadrondatos/datos-abiertos/wiki/Atendiendo-Solicitudes-de-Datos-Abiertos);
 * Presentación y discusión de propuestas de mejora a la oferta de [Datos Abiertos](https://github.com/escuadrondatos/BoK/wiki/Datos-Abiertos) de la Institución; y
 * Seguimiento a acuerdos del [Subgrupo de Fomento](https://github.com/escuadrondatos/datos-abiertos/wiki/Subgrupo-de-Fomento-al-Uso).
 
